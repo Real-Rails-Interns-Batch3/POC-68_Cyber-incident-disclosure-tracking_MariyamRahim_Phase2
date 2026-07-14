@@ -1,3 +1,4 @@
+// frontend/app/components/FilterPanel.tsx
 'use client';
 
 import { useState } from 'react';

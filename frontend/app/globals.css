@@ -1,3 +1,4 @@
+/* frontend/app/globals.css */
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
@@ -8,8 +9,8 @@
   }
   
   body {
-    background-color: #030712;
-    color: #F1F5F9;
+    background-color: #0A0B0F;
+    color: #E8E6ED;
     font-family: system-ui, -apple-system, sans-serif;
     overflow: hidden;
   }
@@ -18,8 +19,8 @@
 @layer components {
   .glass-panel {
     backdrop-filter: blur(12px);
-    background-color: rgba(11, 17, 23, 0.8);
-    border: 1px solid #1F2937;
+    background-color: rgba(18, 20, 28, 0.85);
+    border: 1px solid #1E2130;
   }
 }
 
@@ -30,16 +31,16 @@
 }
 
 ::-webkit-scrollbar-track {
-  background: #0B1117;
+  background: #0A0B0F;
 }
 
 ::-webkit-scrollbar-thumb {
-  background: #1F2937;
+  background: #1E2130;
   border-radius: 3px;
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: #38BDF8;
+  background: #7C8CBA;
 }
 
 /* Table styles */
@@ -51,46 +52,46 @@
 .incident-table th {
   text-align: left;
   padding: 12px;
-  background-color: rgba(56, 189, 248, 0.1);
-  color: #38BDF8;
+  background-color: rgba(124, 140, 186, 0.1);
+  color: #7C8CBA;
   font-size: 11px;
   font-weight: 600;
   text-transform: uppercase;
   letter-spacing: 0.5px;
-  border-bottom: 1px solid #1F2937;
+  border-bottom: 1px solid #1E2130;
 }
 
 .incident-table td {
   padding: 12px;
-  border-bottom: 1px solid #1F2937;
+  border-bottom: 1px solid #1E2130;
   font-size: 13px;
 }
 
 .incident-table tr:hover {
-  background-color: rgba(56, 189, 248, 0.05);
+  background-color: rgba(124, 140, 186, 0.05);
 }
 
-/* Severity badges */
+/* Severity badges - Financial Rail themed */
 .severity-critical {
-  background-color: rgba(239, 68, 68, 0.2);
-  color: #EF4444;
-  border: 1px solid rgba(239, 68, 68, 0.3);
+  background-color: rgba(212, 90, 106, 0.2);
+  color: #D45A6A;
+  border: 1px solid rgba(212, 90, 106, 0.3);
 }
 
 .severity-high {
-  background-color: rgba(249, 115, 22, 0.2);
-  color: #F97316;
-  border: 1px solid rgba(249, 115, 22, 0.3);
+  background-color: rgba(196, 122, 90, 0.2);
+  color: #C47A5A;
+  border: 1px solid rgba(196, 122, 90, 0.3);
 }
 
 .severity-medium {
-  background-color: rgba(245, 158, 11, 0.2);
-  color: #F59E0B;
-  border: 1px solid rgba(245, 158, 11, 0.3);
+  background-color: rgba(124, 140, 186, 0.2);
+  color: #7C8CBA;
+  border: 1px solid rgba(124, 140, 186, 0.3);
 }
 
 .severity-low {
-  background-color: rgba(16, 185, 129, 0.2);
-  color: #10B981;
-  border: 1px solid rgba(16, 185, 129, 0.3);
+  background-color: rgba(107, 158, 122, 0.2);
+  color: #6B9E7A;
+  border: 1px solid rgba(107, 158, 122, 0.3);
 }

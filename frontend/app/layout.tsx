@@ -1,5 +1,5 @@
 import type { Metadata } from 'next';
-import './globals.css';
+require('./globals.css');
 
 export const metadata: Metadata = {
   title: 'Cyber Incident Tracker | Real Rails Intelligence',

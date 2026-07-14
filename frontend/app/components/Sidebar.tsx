@@ -1,3 +1,4 @@
+// frontend/app/components/Sidebar.tsx
 'use client';
 
 import { 
@@ -5,21 +6,21 @@ import {
   AlertCircle, 
   Building2, 
   FileText, 
-  DollarSign,
   Users,
   Clock,
   Download,
-  ExternalLink,
-  AlertTriangle
+  AlertTriangle,
+  X
 } from 'lucide-react';
 
 interface SidebarProps {
   metrics: any;
   selectedIncident: any;
   onExport: () => void;
+  onClose: () => void;
 }
 
-export function Sidebar({ metrics, selectedIncident, onExport }: SidebarProps) {
+export function Sidebar({ metrics, selectedIncident, onExport, onClose }: SidebarProps) {
   const API_BASE = process.env.NEXT_PUBLIC_API_URL || 'http://localhost:8000';
   
   const downloadSample = async () => {
@@ -35,7 +36,15 @@ export function Sidebar({ metrics, selectedIncident, onExport }: SidebarProps) {
   };
   
   return (
-    <aside className="w-[380px] h-full glass-panel border-l border-cyber-border flex flex-col overflow-y-auto">
+    <aside className="w-full h-full glass-panel border-l border-cyber-border flex flex-col overflow-y-auto relative">
+      {/* Close button */}
+      <button
+        onClick={onClose}
+        className="absolute top-4 right-4 p-1.5 hover:bg-cyber-border rounded-lg transition z-10"
+      >
+        <X className="w-4 h-4 text-cyber-tx2" />
+      </button>
+
       <div className="p-5 space-y-6">
         {/* Section A - Core Metrics */}
         <div>
@@ -47,7 +56,7 @@ export function Sidebar({ metrics, selectedIncident, onExport }: SidebarProps) {
           </div>
           
           <h1 className="text-xl font-semibold text-white mb-1">
-            Cyber Risk Dashboard
+            Financial Cyber Risk
           </h1>
           <p className="text-sm text-cyber-tx2 mb-5">
             Public disclosure & incident tracking

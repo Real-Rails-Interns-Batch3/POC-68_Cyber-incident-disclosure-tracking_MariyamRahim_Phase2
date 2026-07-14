@@ -1,3 +1,4 @@
+// frontend/app/page.tsx
 'use client';
 
 import { useState, useEffect } from 'react';
@@ -33,6 +34,7 @@ export default function Home() {
   const [incidentTypes, setIncidentTypes] = useState<any[]>([]);
   const [trendData, setTrendData] = useState<any[]>([]);
   const [selectedIncident, setSelectedIncident] = useState<any>(null);
+  const [isSidebarOpen, setIsSidebarOpen] = useState(false); // Default: closed
 
   // Fetch initial data
   useEffect(() => {
@@ -81,17 +83,23 @@ export default function Home() {
     setFilters(newFilters);
   };
 
+  const toggleSidebar = () => {
+    setIsSidebarOpen(!isSidebarOpen);
+  };
+
   return (
     <div className="w-screen h-screen flex flex-col overflow-hidden">
       <Topbar 
         totalIncidents={metrics?.total_incidents || 0}
         criticalIncidents={metrics?.critical_incidents || 0}
+        onToggleSidebar={toggleSidebar}
+        isSidebarOpen={isSidebarOpen}
       />
       
-      {/* Main 70/30 Layout */}
-      <div className="flex flex-1 w-full overflow-hidden">
-        {/* 70% Area - Main Content */}
-        <div className="flex-1 flex flex-col overflow-hidden p-5 gap-4">
+      {/* Main Layout - 100% width, sidebar as overlay */}
+      <div className="flex-1 relative overflow-hidden">
+        {/* Main Content - Always 100% width */}
+        <div className="w-full h-full flex flex-col overflow-hidden p-5 gap-4">
           {/* Filter Panel - stays at top */}
           <FilterPanel
             filters={filters}
@@ -126,12 +134,26 @@ export default function Home() {
           </div>
         </div>
         
-        {/* 30% Area - Sidebar */}
-        <Sidebar 
-          metrics={metrics}
-          selectedIncident={selectedIncident}
-          onExport={() => window.open(`${API_BASE}/api/export/csv`)}
-        />
+        {/* Sidebar - Overlay on right side */}
+        <div className={`
+          fixed top-0 right-0 h-full w-[420px] z-[1000]
+          transition-all duration-300 ease-in-out
+          ${isSidebarOpen ? 'translate-x-0' : 'translate-x-full'}
+        `}>
+          {/* Backdrop */}
+          {isSidebarOpen && (
+            <div 
+              className="fixed inset-0 bg-black/50 backdrop-blur-sm -z-10"
+              onClick={toggleSidebar}
+            />
+          )}
+          <Sidebar 
+            metrics={metrics}
+            selectedIncident={selectedIncident}
+            onExport={() => window.open(`${API_BASE}/api/export/csv`)}
+            onClose={() => setIsSidebarOpen(false)}
+          />
+        </div>
       </div>
       
       {/* Incident Detail Modal */}

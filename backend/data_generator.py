@@ -34,6 +34,19 @@ def generate_incident_data():
     # Filing types
     filing_types = ['8-K', '10-K', '10-Q', '6-K', '20-F', 'Schedule 14A']
     
+    # --- FIX: Moved descriptions dictionary here ---
+    descriptions = {
+        'Data Breach': "Unauthorized access to customer databases exposed personal information.",
+        'Ransomware Attack': "Ransomware encryption disrupted operations. No ransom payment was disclosed.",
+        'Supply Chain Attack': "Third-party software vendor compromise led to data exposure.",
+        'Phishing Campaign': "Spear-phishing campaign targeted executive accounts. Limited data access confirmed.",
+        'Insider Threat': "Former employee accessed systems after termination. Investigation ongoing.",
+        'DDoS Attack': "Distributed denial-of-service caused service degradation.",
+        'Zero-Day Exploit': "Unknown vulnerability exploited in core systems. Patch deployed.",
+        'System Intrusion': "Advanced persistent threat detected in network. Forensic investigation initiated."
+    }
+    # --- End of fix ---
+    
     # Generate incidents
     incidents = []
     start_date = datetime(2020, 1, 1)
@@ -78,24 +91,11 @@ def generate_incident_data():
         # Create a realistic SEC URL format
         filing_link = f"https://www.sec.gov/Archives/edgar/data/{cik}/{accession}/{filing_type.lower()}_{year}.htm"
 
-        # Add a note that this is synthetic in the description
-        description = f"[SYNTHETIC DATA] {descriptions.get(incident_types[i % len(incident_types)], f'Security incident affecting {company}.')}"
-
         # Incident title
         title = f"{company} Reports {incident_types[i % len(incident_types)]}"
         
-        # Description
-        descriptions = {
-            'Data Breach': f"Unauthorized access to customer databases exposed personal information of {affected_records:,} individuals.",
-            'Ransomware Attack': f"Ransomware encryption disrupted operations for {random.randint(1, 14)} days. No ransom payment was disclosed.",
-            'Supply Chain Attack': f"Third-party software vendor compromise led to data exposure across {random.randint(1, 10)} business units.",
-            'Phishing Campaign': f"Spear-phishing campaign targeted executive accounts. Limited data access confirmed.",
-            'Insider Threat': f"Former employee accessed systems after termination. Investigation ongoing.",
-            'DDoS Attack': f"Distributed denial-of-service caused service degradation for {random.randint(2, 8)} hours.",
-            'Zero-Day Exploit': f"Unknown vulnerability exploited in core systems. Patch deployed within {random.randint(1, 5)} days.",
-            'System Intrusion': f"Advanced persistent threat detected in network. Forensic investigation initiated."
-        }
-        description = descriptions.get(incident_types[i % len(incident_types)], f"Security incident affecting {company}.")
+        # Description - Now descriptions is defined!
+        description = f"[SYNTHETIC DATA] {descriptions.get(incident_types[i % len(incident_types)], f'Security incident affecting {company}.')}"
         
         # Remediation status
         remediation_status = random.choice(['Completed', 'In Progress', 'Under Investigation', 'Pending Review'])

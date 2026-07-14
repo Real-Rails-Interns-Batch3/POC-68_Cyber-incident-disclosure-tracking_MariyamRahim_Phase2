@@ -1,3 +1,4 @@
+// frontend/app/components/SeverityTrendChart.tsx
 'use client';
 
 import { TrendingUp } from 'lucide-react';
@@ -16,12 +17,12 @@ export function SeverityTrendChart({ data, metrics, filters }: SeverityTrendChar
   
   const API_BASE = process.env.NEXT_PUBLIC_API_URL || 'http://localhost:8000';
 
-  // Updated colors - more distinct
+  // Financial Rail colors - Slate-purple theme
   const severityColors = {
-    Critical: '#EF4444',     // Bright Red
-    High: '#8B5CF6',         // Purple
-    Medium: '#06B6D4',       // Cyan
-    Low: '#10B981'           // Green
+    Critical: '#D45A6A',     // Muted red
+    High: '#C47A5A',         // Warm slate
+    Medium: '#7C8CBA',       // Slate-purple
+    Low: '#6B9E7A'           // Muted green
   };
 
   useEffect(() => {
@@ -169,17 +170,17 @@ export function SeverityTrendChart({ data, metrics, filters }: SeverityTrendChar
       {/* Line Chart */}
       <ResponsiveContainer width="100%" height={300}>
         <LineChart data={chartData} margin={{ top: 5, right: 30, left: 0, bottom: 5 }}>
-          <CartesianGrid strokeDasharray="3 3" stroke="#1F2937" />
-          <XAxis dataKey="month" stroke="#94A3B8" fontSize={10} />
-          <YAxis stroke="#94A3B8" fontSize={10} />
+          <CartesianGrid strokeDasharray="3 3" stroke="#1E2130" />
+          <XAxis dataKey="month" stroke="#8A87A8" fontSize={10} />
+          <YAxis stroke="#8A87A8" fontSize={10} />
           <Tooltip 
             contentStyle={{ 
-              backgroundColor: '#0B1117', 
-              border: '1px solid #1F2937',
+              backgroundColor: '#12141C', 
+              border: '1px solid #1E2130',
               borderRadius: '8px',
               fontSize: '11px'
             }}
-            labelStyle={{ color: '#38BDF8' }}
+            labelStyle={{ color: '#7C8CBA' }}
           />
           <Legend 
             wrapperStyle={{ fontSize: '11px' }}
@@ -236,11 +237,11 @@ export function SeverityTrendChart({ data, metrics, filters }: SeverityTrendChar
           </div>
           <div>
             <p className="text-[9px] text-cyber-tx3 uppercase tracking-wider font-mono">Critical Trend</p>
-            <p className="text-xl font-bold text-red-500">{totals.Critical}</p>
+            <p className="text-xl font-bold text-cyber-red">{totals.Critical}</p>
           </div>
           <div>
             <p className="text-[9px] text-cyber-tx3 uppercase tracking-wider font-mono">High Severity</p>
-            <p className="text-xl font-bold text-purple-500">{totals.High}</p>
+            <p className="text-xl font-bold text-cyber-orange">{totals.High}</p>
           </div>
         </div>
       </div>

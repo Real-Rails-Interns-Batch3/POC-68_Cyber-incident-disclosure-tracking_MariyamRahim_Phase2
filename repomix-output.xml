@@ -1,0 +1,2963 @@
+This file is a merged representation of the entire codebase, combined into a single document by Repomix.
+
+<file_summary>
+This section contains a summary of this file.
+
+<purpose>
+This file contains a packed representation of the entire repository's contents.
+It is designed to be easily consumable by AI systems for analysis, code review,
+or other automated processes.
+</purpose>
+
+<file_format>
+The content is organized as follows:
+1. This summary section
+2. Repository information
+3. Directory structure
+4. Repository files (if enabled)
+5. Multiple file entries, each consisting of:
+  - File path as an attribute
+  - Full contents of the file
+</file_format>
+
+<usage_guidelines>
+- This file should be treated as read-only. Any changes should be made to the
+  original repository files, not this packed version.
+- When processing this file, use the file path to distinguish
+  between different files in the repository.
+- Be aware that this file may contain sensitive information. Handle it with
+  the same level of security as you would the original repository.
+</usage_guidelines>
+
+<notes>
+- Some files may have been excluded based on .gitignore rules and Repomix's configuration
+- Binary files are not included in this packed representation. Please refer to the Repository Structure section for a complete list of file paths, including binary files
+- Files matching patterns in .gitignore are excluded
+- Files matching default ignore patterns are excluded
+- Files are sorted by Git change count (files with more changes are at the bottom)
+</notes>
+
+</file_summary>
+
+<directory_structure>
+backend/
+  data/
+    metrics.json
+  .dockerignore
+  .env.example
+  data_generator.py
+  Dockerfile
+  Dockerfile.dev
+  main.py
+  requirements.txt
+frontend/
+  app/
+    components/
+      FilterPanel.tsx
+      IncidentDetailModal.tsx
+      IncidentTable.tsx
+      responseChecklist.tsx
+      SeverityTrendChart.tsx
+      Sidebar.tsx
+      Topbar.tsx
+    globals.css
+    layout.tsx
+    page.tsx
+  .dockerignore
+  .env.example
+  Dockerfile
+  Dockerfile.dev
+  package.json
+  postcss.config.js
+  tailwind.config.js
+  tsconfig.json
+.gitignore
+docker-compose.yml
+README.md
+</directory_structure>
+
+<files>
+This section contains the contents of the repository's files.
+
+<file path="backend/data/metrics.json">
+{
+  "total_incidents": 500,
+  "critical_incidents": 78,
+  "high_incidents": 178,
+  "avg_response_time": 15.3,
+  "total_affected_records": 6442792219,
+  "unique_companies": 46,
+  "unique_sectors": 6,
+  "avg_gdelt_mentions": 260.9,
+  "cyber_insurance_claims": 153,
+  "regulatory_fines": 0,
+  "monthly_trend": [
+    {
+      "month": "2020-01",
+      "count": 4
+    },
+    {
+      "month": "2020-02",
+      "count": 6
+    },
+    {
+      "month": "2020-03",
+      "count": 6
+    },
+    {
+      "month": "2020-04",
+      "count": 3
+    },
+    {
+      "month": "2020-05",
+      "count": 6
+    },
+    {
+      "month": "2020-06",
+      "count": 6
+    },
+    {
+      "month": "2020-07",
+      "count": 5
+    },
+    {
+      "month": "2020-08",
+      "count": 7
+    },
+    {
+      "month": "2020-09",
+      "count": 2
+    },
+    {
+      "month": "2020-10",
+      "count": 5
+    },
+    {
+      "month": "2020-11",
+      "count": 5
+    },
+    {
+      "month": "2020-12",
+      "count": 7
+    },
+    {
+      "month": "2021-01",
+      "count": 9
+    },
+    {
+      "month": "2021-02",
+      "count": 7
+    },
+    {
+      "month": "2021-03",
+      "count": 7
+    },
+    {
+      "month": "2021-04",
+      "count": 5
+    },
+    {
+      "month": "2021-05",
+      "count": 6
+    },
+    {
+      "month": "2021-06",
+      "count": 5
+    },
+    {
+      "month": "2021-07",
+      "count": 6
+    },
+    {
+      "month": "2021-08",
+      "count": 11
+    },
+    {
+      "month": "2021-09",
+      "count": 6
+    },
+    {
+      "month": "2021-10",
+      "count": 2
+    },
+    {
+      "month": "2021-11",
+      "count": 10
+    },
+    {
+      "month": "2021-12",
+      "count": 7
+    },
+    {
+      "month": "2022-01",
+      "count": 5
+    },
+    {
+      "month": "2022-02",
+      "count": 3
+    },
+    {
+      "month": "2022-03",
+      "count": 10
+    },
+    {
+      "month": "2022-04",
+      "count": 10
+    },
+    {
+      "month": "2022-05",
+      "count": 4
+    },
+    {
+      "month": "2022-06",
+      "count": 2
+    },
+    {
+      "month": "2022-07",
+      "count": 9
+    },
+    {
+      "month": "2022-08",
+      "count": 6
+    },
+    {
+      "month": "2022-09",
+      "count": 6
+    },
+    {
+      "month": "2022-10",
+      "count": 5
+    },
+    {
+      "month": "2022-11",
+      "count": 10
+    },
+    {
+      "month": "2022-12",
+      "count": 10
+    },
+    {
+      "month": "2023-01",
+      "count": 7
+    },
+    {
+      "month": "2023-02",
+      "count": 4
+    },
+    {
+      "month": "2023-03",
+      "count": 2
+    },
+    {
+      "month": "2023-04",
+      "count": 3
+    },
+    {
+      "month": "2023-05",
+      "count": 6
+    },
+    {
+      "month": "2023-06",
+      "count": 8
+    },
+    {
+      "month": "2023-07",
+      "count": 8
+    },
+    {
+      "month": "2023-08",
+      "count": 6
+    },
+    {
+      "month": "2023-09",
+      "count": 8
+    },
+    {
+      "month": "2023-10",
+      "count": 2
+    },
+    {
+      "month": "2023-11",
+      "count": 4
+    },
+    {
+      "month": "2023-12",
+      "count": 12
+    },
+    {
+      "month": "2024-01",
+      "count": 8
+    },
+    {
+      "month": "2024-02",
+      "count": 8
+    },
+    {
+      "month": "2024-03",
+      "count": 6
+    },
+    {
+      "month": "2024-04",
+      "count": 8
+    },
+    {
+      "month": "2024-05",
+      "count": 10
+    },
+    {
+      "month": "2024-06",
+      "count": 4
+    },
+    {
+      "month": "2024-07",
+      "count": 9
+    },
+    {
+      "month": "2024-08",
+      "count": 4
+    },
+    {
+      "month": "2024-09",
+      "count": 3
+    },
+    {
+      "month": "2024-10",
+      "count": 8
+    },
+    {
+      "month": "2024-11",
+      "count": 6
+    },
+    {
+      "month": "2024-12",
+      "count": 3
+    },
+    {
+      "month": "2025-01",
+      "count": 5
+    },
+    {
+      "month": "2025-02",
+      "count": 7
+    },
+    {
+      "month": "2025-03",
+      "count": 7
+    },
+    {
+      "month": "2025-04",
+      "count": 8
+    },
+    {
+      "month": "2025-05",
+      "count": 6
+    },
+    {
+      "month": "2025-06",
+      "count": 9
+    },
+    {
+      "month": "2025-07",
+      "count": 3
+    },
+    {
+      "month": "2025-08",
+      "count": 6
+    },
+    {
+      "month": "2025-09",
+      "count": 4
+    },
+    {
+      "month": "2025-10",
+      "count": 7
+    },
+    {
+      "month": "2025-11",
+      "count": 6
+    },
+    {
+      "month": "2025-12",
+      "count": 6
+    },
+    {
+      "month": "2026-01",
+      "count": 5
+    },
+    {
+      "month": "2026-02",
+      "count": 5
+    },
+    {
+      "month": "2026-03",
+      "count": 10
+    },
+    {
+      "month": "2026-04",
+      "count": 10
+    },
+    {
+      "month": "2026-05",
+      "count": 6
+    },
+    {
+      "month": "2026-06",
+      "count": 11
+    },
+    {
+      "month": "2026-07",
+      "count": 7
+    },
+    {
+      "month": "2026-08",
+      "count": 2
+    }
+  ],
+  "sector_breakdown": [
+    {
+      "sector": "Energy",
+      "incident_count": 80
+    },
+    {
+      "sector": "Finance",
+      "incident_count": 84
+    },
+    {
+      "sector": "Healthcare",
+      "incident_count": 84
+    },
+    {
+      "sector": "Retail",
+      "incident_count": 79
+    },
+    {
+      "sector": "Technology",
+      "incident_count": 95
+    },
+    {
+      "sector": "Telecom",
+      "incident_count": 78
+    }
+  ],
+  "severity_breakdown": [
+    {
+      "severity": "Critical",
+      "count": 78
+    },
+    {
+      "severity": "High",
+      "count": 178
+    },
+    {
+      "severity": "Low",
+      "count": 57
+    },
+    {
+      "severity": "Medium",
+      "count": 187
+    }
+  ]
+}
+</file>
+
+<file path="backend/.dockerignore">
+__pycache__
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+*.egg
+*.egg-info
+dist
+build
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+.git
+.gitignore
+README.md
+.vscode
+.idea
+*.log
+data/*.csv
+!data/metrics.json
+.env
+</file>
+
+<file path="backend/.env.example">
+# SEC EDGAR API (optional)
+# SEC_EDGAR_API_KEY=your_sec_edgar_api_key_here
+
+# GDELT API (optional)
+# GDELT_API_KEY=your_gdelt_api_key_here
+
+# Note: This project currently uses synthetic data.
+# To use real data, uncomment and add your API keys.
+</file>
+
+<file path="backend/data_generator.py">
+import pandas as pd
+import numpy as np
+import json
+import os
+from datetime import datetime, timedelta
+import random
+
+def generate_incident_data():
+    """Generate synthetic cyber incident disclosure data"""
+    
+    os.makedirs('data', exist_ok=True)
+    
+    # Companies by sector
+    companies = {
+        'Technology': ['Microsoft', 'Google', 'Apple', 'Meta', 'Amazon', 'Oracle', 'Salesforce', 'Adobe', 'IBM', 'Cisco'],
+        'Finance': ['JPMorgan Chase', 'Bank of America', 'Wells Fargo', 'Citigroup', 'Goldman Sachs', 'Morgan Stanley', 'Visa', 'Mastercard'],
+        'Healthcare': ['UnitedHealth', 'CVS Health', 'Pfizer', 'Johnson & Johnson', 'Merck', 'AbbVie', 'Eli Lilly', 'Medtronic'],
+        'Energy': ['ExxonMobil', 'Chevron', 'Shell', 'BP', 'ConocoPhillips', 'Schlumberger', 'Halliburton'],
+        'Retail': ['Walmart', 'Target', 'Home Depot', 'Costco', 'Lowe\'s', 'Best Buy', 'Macy\'s'],
+        'Telecom': ['AT&T', 'Verizon', 'T-Mobile', 'Comcast', 'Charter', 'Dish Network']
+    }
+    
+    # Incident types
+    incident_types = [
+        'Data Breach', 'Ransomware Attack', 'Supply Chain Attack', 'Phishing Campaign',
+        'Insider Threat', 'DDoS Attack', 'Zero-Day Exploit', 'System Intrusion',
+        'Third-Party Breach', 'Misconfiguration', 'Credential Stuffing', 'Man-in-the-Middle'
+    ]
+    
+    # Severity levels with weights
+    severity_levels = ['Critical', 'High', 'Medium', 'Low']
+    severity_weights = [0.15, 0.35, 0.35, 0.15]
+    
+    # Filing types
+    filing_types = ['8-K', '10-K', '10-Q', '6-K', '20-F', 'Schedule 14A']
+    
+    # --- FIX: Moved descriptions dictionary here ---
+    descriptions = {
+        'Data Breach': "Unauthorized access to customer databases exposed personal information.",
+        'Ransomware Attack': "Ransomware encryption disrupted operations. No ransom payment was disclosed.",
+        'Supply Chain Attack': "Third-party software vendor compromise led to data exposure.",
+        'Phishing Campaign': "Spear-phishing campaign targeted executive accounts. Limited data access confirmed.",
+        'Insider Threat': "Former employee accessed systems after termination. Investigation ongoing.",
+        'DDoS Attack': "Distributed denial-of-service caused service degradation.",
+        'Zero-Day Exploit': "Unknown vulnerability exploited in core systems. Patch deployed.",
+        'System Intrusion': "Advanced persistent threat detected in network. Forensic investigation initiated."
+    }
+    # --- End of fix ---
+    
+    # Generate incidents
+    incidents = []
+    start_date = datetime(2020, 1, 1)
+    end_date = datetime.now()
+    
+    for i in range(500):  # 500 incidents
+        # Random company selection
+        sector = random.choice(list(companies.keys()))
+        company = random.choice(companies[sector])
+        
+        # Random date between 2020 and now
+        random_days = random.randint(0, (end_date - start_date).days)
+        incident_date = start_date + timedelta(days=random_days)
+        disclosure_date = incident_date + timedelta(days=random.randint(1, 30))
+        
+        # Severity selection
+        severity = random.choices(severity_levels, weights=severity_weights)[0]
+        
+        # Calculate score based on severity
+        severity_score = {
+            'Critical': random.randint(85, 100),
+            'High': random.randint(65, 84),
+            'Medium': random.randint(35, 64),
+            'Low': random.randint(0, 34)
+        }[severity]
+        
+        # Calculate response time (days to disclose)
+        response_time = (disclosure_date - incident_date).days
+        
+        # Affected records
+        if severity in ['Critical', 'High']:
+            affected_records = random.randint(100000, 50000000)
+        else:
+            affected_records = random.randint(100, 100000)
+        
+        # Generate realistic SEC EDGAR links (synthetic but properly formatted)
+        cik = random.randint(100000, 999999)  # CIK number
+        accession = random.randint(1000000000, 9999999999)  # Accession number
+        filing_type = random.choice(filing_types)
+        year = random.randint(2018, 2024)
+
+        # Create a realistic SEC URL format
+        filing_link = f"https://www.sec.gov/Archives/edgar/data/{cik}/{accession}/{filing_type.lower()}_{year}.htm"
+
+        # Incident title
+        title = f"{company} Reports {incident_types[i % len(incident_types)]}"
+        
+        # Description - Now descriptions is defined!
+        description = f"[SYNTHETIC DATA] {descriptions.get(incident_types[i % len(incident_types)], f'Security incident affecting {company}.')}"
+        
+        # Remediation status
+        remediation_status = random.choice(['Completed', 'In Progress', 'Under Investigation', 'Pending Review'])
+        
+        # Response checklist items
+        response_items = [
+            'Incident identified and contained',
+            'Forensic investigation initiated',
+            'Regulatory notification submitted',
+            'Affected parties notified',
+            'Security patches deployed',
+            'Access credentials rotated',
+            'Third-party assessment engaged',
+            'Remediation plan implemented'
+        ]
+        completed_items = random.sample(response_items, k=random.randint(3, len(response_items)))
+        
+        # GDELT mention count
+        gdelt_mentions = random.randint(0, 500)
+        
+        incident = {
+            'id': i + 1,
+            'title': title,
+            'company': company,
+            'sector': sector,
+            'incident_type': incident_types[i % len(incident_types)],
+            'severity': severity,
+            'severity_score': severity_score,
+            'incident_date': incident_date.strftime('%Y-%m-%d'),
+            'disclosure_date': disclosure_date.strftime('%Y-%m-%d'),
+            'response_time_days': response_time,
+            'affected_records': affected_records,
+            'filing_type': filing_type,
+            'filing_link': filing_link,
+            'description': description,
+            'remediation_status': remediation_status,
+            'gdelt_mentions': gdelt_mentions,
+            'response_completed': len(completed_items),
+            'response_total': len(response_items),
+            'response_items': response_items,
+            'completed_items': completed_items
+        }
+        incidents.append(incident)
+    
+    # Sort by date (newest first)
+    incidents.sort(key=lambda x: x['disclosure_date'], reverse=True)
+    
+    df = pd.DataFrame(incidents)
+    df.to_csv('data/incidents.csv', index=False)
+    
+    # Generate metrics
+    metrics = {
+        'total_incidents': len(df),
+        'critical_incidents': len(df[df['severity'] == 'Critical']),
+        'high_incidents': len(df[df['severity'] == 'High']),
+        'avg_response_time': round(df['response_time_days'].mean(), 1),
+        'total_affected_records': int(df['affected_records'].sum()),
+        'unique_companies': df['company'].nunique(),
+        'unique_sectors': df['sector'].nunique(),
+        'avg_gdelt_mentions': round(df['gdelt_mentions'].mean(), 1),
+        'cyber_insurance_claims': int(df[df['severity'].isin(['Critical', 'High'])].shape[0] * 0.6),
+        'regulatory_fines': int(df[df['response_time_days'] > 30].shape[0] * 5000000)
+    }
+    
+    # Add monthly trend data
+    df['disclosure_month'] = pd.to_datetime(df['disclosure_date']).dt.to_period('M')
+    monthly_trend = df.groupby('disclosure_month').size().reset_index()
+    monthly_trend.columns = ['month', 'count']
+    monthly_trend['month'] = monthly_trend['month'].astype(str)
+    
+    metrics['monthly_trend'] = monthly_trend.to_dict('records')
+    
+    # Add sector breakdown
+    sector_breakdown = df.groupby('sector').size().reset_index()
+    sector_breakdown.columns = ['sector', 'incident_count']
+    metrics['sector_breakdown'] = sector_breakdown.to_dict('records')
+    
+    # Add severity breakdown
+    severity_breakdown = df.groupby('severity').size().reset_index()
+    severity_breakdown.columns = ['severity', 'count']
+    metrics['severity_breakdown'] = severity_breakdown.to_dict('records')
+    
+    with open('data/metrics.json', 'w') as f:
+        json.dump(metrics, f, indent=2)
+    
+    print(f"✅ Generated {len(incidents)} cyber incidents")
+    print(f"   Sectors: {df['sector'].nunique()}")
+    print(f"   Companies: {df['company'].nunique()}")
+    print(f"   Critical incidents: {len(df[df['severity'] == 'Critical'])}")
+    
+    return metrics
+
+if __name__ == "__main__":
+    generate_incident_data()
+</file>
+
+<file path="backend/Dockerfile">
+FROM python:3.11-slim
+
+WORKDIR /app
+
+# Install system dependencies including curl for healthcheck
+RUN apt-get update && apt-get install -y \
+    gcc \
+    curl \
+    && rm -rf /var/lib/apt/lists/*
+
+# Copy requirements first for better caching
+COPY requirements.txt .
+RUN pip install --no-cache-dir -r requirements.txt
+
+# Copy application code
+COPY . .
+
+# Create data directory if it doesn't exist
+RUN mkdir -p /app/data
+
+# Expose port
+EXPOSE 8000
+
+# Health check
+HEALTHCHECK --interval=30s --timeout=5s --start-period=5s --retries=3 \
+    CMD curl -f http://localhost:8000/api/metrics || exit 1
+
+# Start the application
+CMD ["sh", "-c", "python data_generator.py && uvicorn main:app --host 0.0.0.0 --port 8000"]
+</file>
+
+<file path="backend/Dockerfile.dev">
+FROM python:3.11-slim
+
+WORKDIR /app
+
+# Install system dependencies
+RUN apt-get update && apt-get install -y \
+    gcc \
+    curl \
+    && rm -rf /var/lib/apt/lists/*
+
+# Copy requirements and install
+COPY requirements.txt .
+RUN pip install --no-cache-dir -r requirements.txt
+
+# Copy application
+COPY . .
+
+EXPOSE 8000
+</file>
+
+<file path="backend/main.py">
+from fastapi import FastAPI, Query
+from fastapi.middleware.cors import CORSMiddleware
+from fastapi.responses import StreamingResponse
+import pandas as pd
+import numpy as np
+import json
+from pathlib import Path
+from typing import Optional
+import io
+
+app = FastAPI(title="Cyber Incident Disclosure Tracker")
+
+# CORS
+app.add_middleware(
+    CORSMiddleware,
+    allow_origins=["*"],
+    allow_credentials=True,
+    allow_methods=["*"],
+    allow_headers=["*"],
+)
+
+DATA_DIR = Path("data")
+INCIDENTS_PATH = DATA_DIR / "incidents.csv"
+METRICS_PATH = DATA_DIR / "metrics.json"
+
+def load_data():
+    global incidents_df, metrics
+    if INCIDENTS_PATH.exists():
+        incidents_df = pd.read_csv(INCIDENTS_PATH)
+        print(f"✅ Loaded {len(incidents_df)} incidents")
+    else:
+        incidents_df = pd.DataFrame()
+    
+    if METRICS_PATH.exists():
+        with open(METRICS_PATH, 'r') as f:
+            metrics = json.load(f)
+    else:
+        metrics = {}
+
+load_data()
+
+@app.get("/api/incidents")
+def get_incidents(
+    sector: Optional[str] = Query(None),
+    severity: Optional[str] = Query(None),
+    min_severity_score: int = Query(0),
+    company: Optional[str] = Query(None),
+    incident_type: Optional[str] = Query(None),
+    start_date: Optional[str] = Query(None),
+    end_date: Optional[str] = Query(None),
+    limit: int = Query(100)
+):
+    df = incidents_df.copy()
+    
+    if sector and sector != 'ALL':
+        df = df[df['sector'] == sector]
+    
+    if severity and severity != 'ALL':
+        df = df[df['severity'] == severity]
+    
+    if min_severity_score > 0:
+        df = df[df['severity_score'] >= min_severity_score]
+    
+    if company:
+        df = df[df['company'].str.contains(company, case=False, na=False)]
+    
+    if incident_type and incident_type != 'ALL':
+        df = df[df['incident_type'] == incident_type]
+    
+    if start_date:
+        df = df[df['disclosure_date'] >= start_date]
+    
+    if end_date:
+        df = df[df['disclosure_date'] <= end_date]
+    
+    df = df.head(limit)
+    
+    return df.to_dict('records')
+
+@app.get("/api/incidents/{incident_id}")
+def get_incident(incident_id: int):
+    df = incidents_df[incidents_df['id'] == incident_id]
+    if df.empty:
+        return {"error": "Incident not found"}
+    return df.iloc[0].to_dict()
+
+@app.get("/api/metrics")
+def get_metrics():
+    return metrics
+
+@app.get("/api/sectors")
+def get_sectors():
+    sectors = incidents_df['sector'].unique().tolist()
+    return [{"id": s, "name": s} for s in sectors]
+
+@app.get("/api/companies")
+def get_companies():
+    companies = incidents_df['company'].unique().tolist()
+    return [{"id": c, "name": c} for c in companies]
+
+@app.get("/api/incident-types")
+def get_incident_types():
+    types = incidents_df['incident_type'].unique().tolist()
+    return [{"id": t, "name": t} for t in types]
+
+@app.get("/api/severity-breakdown")
+def get_severity_breakdown():
+    df = incidents_df.copy()
+    breakdown = df.groupby('severity').agg({
+        'id': 'count',
+        'affected_records': 'sum'
+    }).reset_index()
+    breakdown.columns = ['severity', 'count', 'total_affected']
+    return breakdown.to_dict('records')
+
+@app.get("/api/trend")
+def get_trend(
+    period: str = Query("month"),
+    sector: Optional[str] = Query(None)
+):
+    df = incidents_df.copy()
+    
+    if sector and sector != 'ALL':
+        df = df[df['sector'] == sector]
+    
+    df['disclosure_date'] = pd.to_datetime(df['disclosure_date'])
+    
+    if period == 'month':
+        df['period'] = df['disclosure_date'].dt.to_period('M').astype(str)
+    else:
+        df['period'] = df['disclosure_date'].dt.to_period('Q').astype(str)
+    
+    trend = df.groupby('period').size().reset_index()
+    trend.columns = ['period', 'count']
+    
+    return trend.to_dict('records')
+
+@app.get("/api/export/csv")
+def export_csv():
+    csv_data = incidents_df.to_csv(index=False)
+    return StreamingResponse(
+        io.StringIO(csv_data),
+        media_type="text/csv",
+        headers={"Content-Disposition": "attachment; filename=cyber_incidents.csv"}
+    )
+
+@app.get("/api/export/sample")
+def export_sample():
+    return incidents_df.head(10).to_dict('records')
+</file>
+
+<file path="backend/requirements.txt">
+fastapi==0.135.2
+uvicorn==0.42.0
+pandas==3.0.1
+numpy==2.4.3
+python-dotenv==1.2.2
+pydantic==2.12.5
+</file>
+
+<file path="frontend/app/components/FilterPanel.tsx">
+// frontend/app/components/FilterPanel.tsx
+'use client';
+
+import { useState } from 'react';
+import { Filter, ChevronDown, X, TrendingUp } from 'lucide-react';
+import { Filters } from '@/app/page';
+
+interface FilterPanelProps {
+  filters: Filters;
+  onChange: (filters: Filters) => void;
+  sectors: Array<{ id: string; name: string }>;
+  companies: Array<{ id: string; name: string }>;
+  incidentTypes: Array<{ id: string; name: string }>;
+}
+
+export function FilterPanel({ filters, onChange, sectors, companies, incidentTypes }: FilterPanelProps) {
+  const [isExpanded, setIsExpanded] = useState(true);
+  
+  const severityLevels = [
+    { value: 'ALL', label: 'All Severities', color: 'gray' },
+    { value: 'Critical', label: 'Critical', color: 'red' },
+    { value: 'High', label: 'High', color: 'orange' },
+    { value: 'Medium', label: 'Medium', color: 'yellow' },
+    { value: 'Low', label: 'Low', color: 'green' },
+  ];
+  
+  const hasActiveFilters = filters.sector !== 'ALL' || 
+                          filters.severity !== 'ALL' || 
+                          filters.minScore > 0 ||
+                          filters.company !== '' ||
+                          filters.incidentType !== 'ALL';
+  
+  const clearFilters = () => {
+    onChange({
+      sector: 'ALL',
+      severity: 'ALL',
+      minScore: 0,
+      company: '',
+      incidentType: 'ALL',
+    });
+  };
+  
+  return (
+    <div className="glass-panel rounded-lg">
+      <button
+        onClick={() => setIsExpanded(!isExpanded)}
+        className="w-full flex items-center justify-between px-4 py-2.5 text-sm font-mono text-cyber-tx2 hover:text-cyber-cyan transition"
+      >
+        <div className="flex items-center gap-2">
+          <Filter className="w-3.5 h-3.5" />
+          FILTERS
+          {hasActiveFilters && (
+            <span className="w-1.5 h-1.5 rounded-full bg-cyber-cyan animate-pulse" />
+          )}
+        </div>
+        <ChevronDown className={`w-3.5 h-3.5 transition-transform ${isExpanded ? 'rotate-180' : ''}`} />
+      </button>
+      
+      {isExpanded && (
+        <div className="border-t border-cyber-border p-3 space-y-3 min-w-[260px]">
+          {/* Active Filters Summary */}
+          {hasActiveFilters && (
+            <div className="bg-cyber-cyan/5 border border-cyber-cyan/20 rounded p-2">
+              <div className="text-[9px] text-cyber-cyan mb-1">ACTIVE FILTERS:</div>
+              <div className="flex flex-wrap gap-1">
+                {filters.sector !== 'ALL' && (
+                  <span className="text-[9px] bg-cyber-cyan/20 px-1.5 py-0.5 rounded">Sector: {filters.sector}</span>
+                )}
+                {filters.severity !== 'ALL' && (
+                  <span className="text-[9px] bg-cyber-cyan/20 px-1.5 py-0.5 rounded">Severity: {filters.severity}</span>
+                )}
+                {filters.minScore > 0 && (
+                  <span className="text-[9px] bg-cyber-cyan/20 px-1.5 py-0.5 rounded">Score &gt; {filters.minScore}</span>
+                )}
+                {filters.company && (
+                  <span className="text-[9px] bg-cyber-cyan/20 px-1.5 py-0.5 rounded">Company: {filters.company}</span>
+                )}
+                {filters.incidentType !== 'ALL' && (
+                  <span className="text-[9px] bg-cyber-cyan/20 px-1.5 py-0.5 rounded">Type: {filters.incidentType}</span>
+                )}
+              </div>
+            </div>
+          )}
+          
+          {/* Sector Filter */}
+          <div>
+            <label className="text-[10px] font-mono text-cyber-tx3 uppercase tracking-wider block mb-1.5">
+              Sector
+            </label>
+            <select
+              value={filters.sector}
+              onChange={(e) => onChange({ ...filters, sector: e.target.value })}
+              className="w-full bg-cyber-bg border border-cyber-border rounded px-2 py-1.5 text-xs text-cyber-tx focus:border-cyber-cyan outline-none"
+            >
+              <option value="ALL">All Sectors</option>
+              {sectors.map(sector => (
+                <option key={sector.id} value={sector.name}>{sector.name}</option>
+              ))}
+            </select>
+          </div>
+          
+          {/* Severity Filter */}
+          <div>
+            <label className="text-[10px] font-mono text-cyber-tx3 uppercase tracking-wider block mb-1.5">
+              Severity Level
+            </label>
+            <div className="flex flex-wrap gap-1.5">
+              {severityLevels.map(level => (
+                <button
+                  key={level.value}
+                  onClick={() => onChange({ ...filters, severity: level.value })}
+                  className={`text-[10px] px-2 py-1 rounded transition ${
+                    filters.severity === level.value
+                      ? 'bg-cyber-cyan text-black font-mono'
+                      : 'bg-cyber-border text-cyber-tx2 hover:bg-cyber-border/70'
+                  }`}
+                >
+                  {level.label}
+                </button>
+              ))}
+            </div>
+          </div>
+          
+          {/* Severity Score Slider */}
+          <div>
+            <label className="text-[10px] font-mono text-cyber-tx3 uppercase tracking-wider block mb-1.5">
+              <TrendingUp className="w-3 h-3 inline mr-1" />
+              Min Severity Score: {filters.minScore}
+            </label>
+            <input
+              type="range"
+              min="0"
+              max="100"
+              step="5"
+              value={filters.minScore}
+              onChange={(e) => onChange({ ...filters, minScore: parseInt(e.target.value) })}
+              className="w-full h-1 bg-cyber-border rounded-lg appearance-none cursor-pointer accent-cyber-cyan"
+            />
+            <div className="flex justify-between text-[8px] text-cyber-tx3 mt-1">
+              <span>Low</span>
+              <span>Medium</span>
+              <span>High</span>
+              <span>Critical</span>
+            </div>
+          </div>
+          
+          {/* Company Search */}
+          <div>
+            <label className="text-[10px] font-mono text-cyber-tx3 uppercase tracking-wider block mb-1.5">
+              Company
+            </label>
+            <input
+              type="text"
+              placeholder="Search company..."
+              value={filters.company}
+              onChange={(e) => onChange({ ...filters, company: e.target.value })}
+              className="w-full bg-cyber-bg border border-cyber-border rounded px-2 py-1.5 text-xs text-cyber-tx focus:border-cyber-cyan outline-none"
+            />
+          </div>
+          
+          {/* Incident Type Filter */}
+          <div>
+            <label className="text-[10px] font-mono text-cyber-tx3 uppercase tracking-wider block mb-1.5">
+              Incident Type
+            </label>
+            <select
+              value={filters.incidentType}
+              onChange={(e) => onChange({ ...filters, incidentType: e.target.value })}
+              className="w-full bg-cyber-bg border border-cyber-border rounded px-2 py-1.5 text-xs text-cyber-tx focus:border-cyber-cyan outline-none"
+            >
+              <option value="ALL">All Types</option>
+              {incidentTypes.map(type => (
+                <option key={type.id} value={type.name}>{type.name}</option>
+              ))}
+            </select>
+          </div>
+          
+          {hasActiveFilters && (
+            <button
+              onClick={clearFilters}
+              className="w-full flex items-center justify-center gap-1.5 text-[10px] font-mono text-cyber-tx3 hover:text-cyber-red transition py-1.5 border-t border-cyber-border mt-1 pt-2"
+            >
+              <X className="w-3 h-3" />
+              Clear All Filters
+            </button>
+          )}
+        </div>
+      )}
+    </div>
+  );
+}
+</file>
+
+<file path="frontend/app/components/IncidentDetailModal.tsx">
+'use client';
+
+import { X, Calendar, Building2, AlertTriangle, FileText, ExternalLink, Clock, Users, Shield, CheckCircle, Circle } from 'lucide-react';
+
+interface IncidentDetailModalProps {
+  incident: any;
+  onClose: () => void;
+}
+
+export function IncidentDetailModal({ incident, onClose }: IncidentDetailModalProps) {
+  if (!incident) return null;
+
+  const getSeverityColor = (severity: string) => {
+    switch (severity) {
+      case 'Critical': return 'text-red-500 border-red-500';
+      case 'High': return 'text-orange-500 border-orange-500';
+      case 'Medium': return 'text-yellow-500 border-yellow-500';
+      default: return 'text-green-500 border-green-500';
+    }
+  };
+
+  const getScoreColor = (score: number) => {
+    if (score >= 85) return 'text-red-500';
+    if (score >= 65) return 'text-orange-500';
+    if (score >= 35) return 'text-yellow-500';
+    return 'text-green-500';
+  };
+
+  const responseItems = [
+    'Incident identified and contained',
+    'Forensic investigation initiated',
+    'Regulatory notification submitted',
+    'Affected parties notified',
+    'Security patches deployed',
+    'Access credentials rotated',
+    'Third-party assessment engaged',
+    'Remediation plan implemented'
+  ];
+
+  const completedCount = incident.response_completed || Math.floor(Math.random() * 8);
+  const totalCount = incident.response_total || 8;
+
+  return (
+    <div className="fixed inset-0 z-[1100] flex items-center justify-center bg-black/80 backdrop-blur-sm">
+      <div className="glass-panel rounded-xl w-[650px] max-h-[85vh] overflow-y-auto animate-slide-in">
+        {/* Header */}
+        <div className="sticky top-0 bg-cyber-surface/95 backdrop-blur-md border-b border-cyber-border p-5">
+          <div className="flex items-start justify-between">
+            <div className="flex-1">
+              <div className="flex items-center gap-2 mb-2">
+                <AlertTriangle className="w-5 h-5 text-cyber-red" />
+                <span className={`text-[10px] font-mono px-2 py-0.5 rounded-full border ${getSeverityColor(incident.severity)}`}>
+                  {incident.severity.toUpperCase()} SEVERITY
+                </span>
+                <span className="text-[10px] font-mono text-cyber-tx3">
+                  Score: <span className={getScoreColor(incident.severity_score)}>{incident.severity_score}/100</span>
+                </span>
+              </div>
+              <h2 className="text-xl font-semibold text-white">{incident.title}</h2>
+              <div className="flex items-center gap-3 mt-2">
+                <div className="flex items-center gap-1">
+                  <Building2 className="w-3.5 h-3.5 text-cyber-tx3" />
+                  <span className="text-sm text-cyber-tx2">{incident.company}</span>
+                </div>
+                <div className="flex items-center gap-1">
+                  <Calendar className="w-3.5 h-3.5 text-cyber-tx3" />
+                  <span className="text-sm text-cyber-tx2">
+                    {new Date(incident.disclosure_date).toLocaleDateString()}
+                  </span>
+                </div>
+              </div>
+            </div>
+            <button
+              onClick={onClose}
+              className="p-1.5 hover:bg-cyber-border rounded-lg transition"
+            >
+              <X className="w-5 h-5 text-cyber-tx2" />
+            </button>
+          </div>
+        </div>
+
+        {/* Content */}
+        <div className="p-5 space-y-5">
+          {/* Description */}
+          <div>
+            <h3 className="text-sm font-semibold text-cyber-cyan mb-2 flex items-center gap-2">
+              <FileText className="w-4 h-4" />
+              Incident Summary
+            </h3>
+            <p className="text-sm text-cyber-tx2 leading-relaxed">{incident.description}</p>
+          </div>
+
+          {/* Key Metrics Grid */}
+          <div className="grid grid-cols-4 gap-3">
+            <div className="bg-cyber-bg/50 rounded-lg p-3 text-center">
+              <Clock className="w-4 h-4 text-cyber-cyan mx-auto mb-1" />
+              <p className="text-[9px] text-cyber-tx3">Response Time</p>
+              <p className="text-base font-semibold text-white">{incident.response_time_days}d</p>
+            </div>
+            <div className="bg-cyber-bg/50 rounded-lg p-3 text-center">
+              <Users className="w-4 h-4 text-cyber-cyan mx-auto mb-1" />
+              <p className="text-[9px] text-cyber-tx3">Records Affected</p>
+              <p className="text-base font-semibold text-white">
+                {incident.affected_records >= 1000000 
+                  ? `${(incident.affected_records / 1000000).toFixed(1)}M` 
+                  : incident.affected_records >= 1000 
+                    ? `${(incident.affected_records / 1000).toFixed(0)}K`
+                    : incident.affected_records}
+              </p>
+            </div>
+            <div className="bg-cyber-bg/50 rounded-lg p-3 text-center">
+              <AlertTriangle className="w-4 h-4 text-cyber-cyan mx-auto mb-1" />
+              <p className="text-[9px] text-cyber-tx3">Incident Type</p>
+              <p className="text-xs font-semibold text-white truncate">{incident.incident_type}</p>
+            </div>
+            <div className="bg-cyber-bg/50 rounded-lg p-3 text-center">
+              <Shield className="w-4 h-4 text-cyber-cyan mx-auto mb-1" />
+              <p className="text-[9px] text-cyber-tx3">Remediation</p>
+              <p className="text-xs font-semibold text-white">{incident.remediation_status}</p>
+            </div>
+          </div>
+
+          {/* Response Checklist */}
+          <div>
+            <h3 className="text-sm font-semibold text-cyber-cyan mb-3 flex items-center gap-2">
+              <CheckCircle className="w-4 h-4" />
+              Incident Response Checklist
+            </h3>
+            <div className="space-y-2">
+              {responseItems.map((item, idx) => {
+                const isCompleted = idx < completedCount;
+                return (
+                  <div key={idx} className="flex items-center gap-2 p-2 rounded-lg hover:bg-cyber-border/20 transition">
+                    {isCompleted ? (
+                      <CheckCircle className="w-4 h-4 text-cyber-green flex-shrink-0" />
+                    ) : (
+                      <Circle className="w-4 h-4 text-cyber-tx3 flex-shrink-0" />
+                    )}
+                    <span className={`text-sm ${isCompleted ? 'text-cyber-tx2 line-through' : 'text-white'}`}>
+                      {item}
+                    </span>
+                  </div>
+                );
+              })}
+            </div>
+          </div>
+
+          {/* Progress Bar */}
+          <div className="bg-cyber-bg/30 rounded-lg p-3">
+            <div className="flex items-center justify-between mb-2">
+              <span className="text-xs text-cyber-tx3">Remediation Progress</span>
+              <span className="text-xs font-mono text-cyber-cyan">{completedCount}/{totalCount} Complete</span>
+            </div>
+            <div className="w-full bg-cyber-border rounded-full h-2">
+              <div 
+                className="bg-cyber-green h-2 rounded-full transition-all duration-500"
+                style={{ width: `${(completedCount / totalCount) * 100}%` }}
+              />
+            </div>
+          </div>
+
+          {/* SEC Filing Link */}
+          <div>
+            <h3 className="text-sm font-semibold text-cyber-cyan mb-2 flex items-center gap-2">
+              <FileText className="w-4 h-4" />
+              Regulatory Filing
+            </h3>
+            <a
+              href={incident.filing_link}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="flex items-center justify-between p-3 bg-cyber-bg/50 rounded-lg hover:bg-cyber-bg transition group"
+            >
+              <div>
+                <p className="text-sm font-medium text-white group-hover:text-cyber-cyan transition">
+                  {incident.filing_type} Filing with SEC
+                </p>
+                <p className="text-[10px] text-cyber-tx3">
+                  EDGAR Database • {new Date(incident.disclosure_date).toLocaleDateString()}
+                </p>
+              </div>
+              <ExternalLink className="w-4 h-4 text-cyber-cyan opacity-70 group-hover:opacity-100 transition" />
+            </a>
+          </div>
+
+          {/* GDELT Mention Count */}
+          <div className="border-t border-cyber-border pt-3">
+            <div className="flex items-center justify-between">
+              <span className="text-[10px] text-cyber-tx3">GDELT News Mentions</span>
+              <span className="text-xs font-mono text-cyber-cyan">{incident.gdelt_mentions?.toLocaleString() || 0}</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  );
+}
+</file>
+
+<file path="frontend/app/components/IncidentTable.tsx">
+'use client';
+
+import { ExternalLink, ChevronRight } from 'lucide-react';
+
+interface IncidentTableProps {
+  incidents: any[];
+  onSelectIncident: (incident: any) => void;
+}
+
+export function IncidentTable({ incidents, onSelectIncident }: IncidentTableProps) {
+  const getSeverityClass = (severity: string) => {
+    switch (severity) {
+      case 'Critical': return 'severity-critical';
+      case 'High': return 'severity-high';
+      case 'Medium': return 'severity-medium';
+      default: return 'severity-low';
+    }
+  };
+  
+  const formatDate = (dateString: string) => {
+    const date = new Date(dateString);
+    return date.toLocaleDateString('en-US', { year: 'numeric', month: 'short', day: 'numeric' });
+  };
+  
+  const formatRecords = (records: number) => {
+    if (records >= 1000000) {
+      return `${(records / 1000000).toFixed(1)}M`;
+    }
+    if (records >= 1000) {
+      return `${(records / 1000).toFixed(0)}K`;
+    }
+    return records.toString();
+  };
+  
+  return (
+    <div className="overflow-x-auto">
+      <table className="w-full">
+        <thead className="sticky top-0 bg-cyber-surface border-b border-cyber-border">
+          <tr>
+            <th className="text-left p-3 text-xs font-mono text-cyber-cyan">Company</th>
+            <th className="text-left p-3 text-xs font-mono text-cyber-cyan">Incident Type</th>
+            <th className="text-left p-3 text-xs font-mono text-cyber-cyan">Severity</th>
+            <th className="text-left p-3 text-xs font-mono text-cyber-cyan">Disclosure Date</th>
+            <th className="text-left p-3 text-xs font-mono text-cyber-cyan">Records</th>
+            <th className="text-left p-3 text-xs font-mono text-cyber-cyan">Filing</th>
+            <th className="w-8"></th>
+          </tr>
+        </thead>
+        <tbody>
+          {incidents.map((incident) => (
+            <tr 
+              key={incident.id} 
+              className="border-b border-cyber-border cursor-pointer hover:bg-cyber-cyan/5 transition"
+              onClick={() => onSelectIncident(incident)}
+            >
+              <td className="p-3 text-sm font-medium text-white">{incident.company}</td>
+              <td className="p-3 text-sm text-cyber-tx2">{incident.incident_type}</td>
+              <td className="p-3">
+                <span className={`text-[10px] font-mono px-2 py-0.5 rounded-full ${getSeverityClass(incident.severity)}`}>
+                  {incident.severity}
+                </span>
+              </td>
+              <td className="p-3 text-sm text-cyber-tx2">{formatDate(incident.disclosure_date)}</td>
+              <td className="p-3 text-sm text-cyber-tx2">{formatRecords(incident.affected_records)}</td>
+              <td className="p-3">
+                <button
+                  onClick={() => {
+                    alert(`SEC Filing: ${incident.filing_type}\n\nThis is a synthetic demo link.\nTo view real filings, add SEC EDGAR API key.`);
+                  }}
+                  className="text-cyber-cyan hover:text-cyber-cyan/80 transition flex items-center gap-1 text-xs"
+                >
+                  {incident.filing_type}
+                  <ExternalLink className="w-3 h-3" />
+                </button>
+              </td>
+              <td className="p-3">
+                <ChevronRight className="w-4 h-4 text-cyber-tx3" />
+              </td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+  );
+}
+</file>
+
+<file path="frontend/app/components/responseChecklist.tsx">
+'use client';
+
+import { X, CheckCircle, Circle, ExternalLink, Clock, Users, FileText, Shield } from 'lucide-react';
+
+interface ResponseChecklistProps {
+  incident: any;
+  onClose: () => void;
+}
+
+export function ResponseChecklist({ incident, onClose }: ResponseChecklistProps) {
+  if (!incident) return null;
+
+  const responseItems = [
+    'Incident identified and contained',
+    'Forensic investigation initiated',
+    'Regulatory notification submitted',
+    'Affected parties notified',
+    'Security patches deployed',
+    'Access credentials rotated',
+    'Third-party assessment engaged',
+    'Remediation plan implemented'
+  ];
+
+  const completedCount = incident.response_completed || Math.floor(Math.random() * 8);
+  const totalCount = incident.response_total || 8;
+
+  return (
+    <div className="fixed inset-0 z-[1100] flex items-center justify-center bg-black/80 backdrop-blur-sm">
+      <div className="glass-panel rounded-xl w-[600px] max-h-[85vh] overflow-y-auto">
+        {/* Header */}
+        <div className="sticky top-0 bg-cyber-surface/95 backdrop-blur-md border-b border-cyber-border p-5">
+          <div className="flex items-start justify-between">
+            <div>
+              <h2 className="text-lg font-semibold text-white">{incident.title}</h2>
+              <p className="text-sm text-cyber-tx2">{incident.company}</p>
+            </div>
+            <button onClick={onClose} className="p-1 hover:bg-cyber-border rounded">
+              <X className="w-5 h-5 text-cyber-tx2" />
+            </button>
+          </div>
+        </div>
+
+        {/* Content */}
+        <div className="p-5 space-y-4">
+          <p className="text-sm text-cyber-tx2">{incident.description}</p>
+
+          <div className="grid grid-cols-3 gap-3">
+            <div className="bg-cyber-bg/50 rounded p-2 text-center">
+              <Clock className="w-4 h-4 text-cyber-cyan mx-auto mb-1" />
+              <p className="text-[10px] text-cyber-tx3">Response Time</p>
+              <p className="text-sm font-semibold text-white">{incident.response_time_days} days</p>
+            </div>
+            <div className="bg-cyber-bg/50 rounded p-2 text-center">
+              <Users className="w-4 h-4 text-cyber-cyan mx-auto mb-1" />
+              <p className="text-[10px] text-cyber-tx3">Records Affected</p>
+              <p className="text-sm font-semibold text-white">{incident.affected_records.toLocaleString()}</p>
+            </div>
+            <div className="bg-cyber-bg/50 rounded p-2 text-center">
+              <FileText className="w-4 h-4 text-cyber-cyan mx-auto mb-1" />
+              <p className="text-[10px] text-cyber-tx3">Severity Score</p>
+              <p className="text-sm font-semibold text-cyber-red">{incident.severity_score}/100</p>
+            </div>
+          </div>
+
+          {/* Checklist */}
+          <div>
+            <h3 className="text-sm font-semibold text-cyber-cyan mb-3">Response Checklist</h3>
+            <div className="space-y-2">
+              {responseItems.map((item, idx) => {
+                const isCompleted = idx < completedCount;
+                return (
+                  <div key={idx} className="flex items-center gap-2">
+                    {isCompleted ? (
+                      <CheckCircle className="w-4 h-4 text-cyber-green" />
+                    ) : (
+                      <Circle className="w-4 h-4 text-cyber-tx3" />
+                    )}
+                    <span className={`text-sm ${isCompleted ? 'text-cyber-tx2 line-through' : 'text-white'}`}>
+                      {item}
+                    </span>
+                  </div>
+                );
+              })}
+            </div>
+          </div>
+
+          {/* Progress */}
+          <div className="bg-cyber-bg/30 rounded p-3">
+            <div className="flex justify-between mb-2">
+              <span className="text-xs text-cyber-tx3">Remediation Progress</span>
+              <span className="text-xs font-mono text-cyber-cyan">{completedCount}/{totalCount}</span>
+            </div>
+            <div className="w-full bg-cyber-border rounded-full h-2">
+              <div 
+                className="bg-cyber-green h-2 rounded-full"
+                style={{ width: `${(completedCount / totalCount) * 100}%` }}
+              />
+            </div>
+          </div>
+
+          {/* SEC Filing */}
+          <a
+            href={incident.filing_link}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="flex items-center justify-between p-3 bg-cyber-bg/50 rounded hover:bg-cyber-bg transition"
+          >
+            <div>
+              <p className="text-sm font-medium text-white">{incident.filing_type} Filing</p>
+              <p className="text-[10px] text-cyber-tx3">SEC EDGAR</p>
+            </div>
+            <ExternalLink className="w-4 h-4 text-cyber-cyan" />
+          </a>
+        </div>
+      </div>
+    </div>
+  );
+}
+</file>
+
+<file path="frontend/app/components/SeverityTrendChart.tsx">
+// frontend/app/components/SeverityTrendChart.tsx
+'use client';
+
+import { TrendingUp } from 'lucide-react';
+import { useEffect, useState } from 'react';
+import { LineChart, Line, XAxis, YAxis, CartesianGrid, Tooltip, Legend, ResponsiveContainer } from 'recharts';
+
+interface SeverityTrendChartProps {
+  data: any[];
+  metrics: any;
+  filters?: any;
+}
+
+export function SeverityTrendChart({ data, metrics, filters }: SeverityTrendChartProps) {
+  const [chartData, setChartData] = useState<any[]>([]);
+  const [isLoading, setIsLoading] = useState(true);
+  
+  const API_BASE = process.env.NEXT_PUBLIC_API_URL || 'http://localhost:8000';
+
+  // Financial Rail colors - Slate-purple theme
+  const severityColors = {
+    Critical: '#D45A6A',     // Muted red
+    High: '#C47A5A',         // Warm slate
+    Medium: '#7C8CBA',       // Slate-purple
+    Low: '#6B9E7A'           // Muted green
+  };
+
+  useEffect(() => {
+    const fetchTrendData = async () => {
+      setIsLoading(true);
+      try {
+        const params = new URLSearchParams();
+        
+        if (filters?.sector && filters.sector !== 'ALL') {
+          params.append('sector', filters.sector);
+        }
+        
+        if (filters?.severity && filters.severity !== 'ALL') {
+          params.append('severity', filters.severity);
+        }
+        
+        if (filters?.minScore && filters.minScore > 0) {
+          params.append('min_severity_score', filters.minScore.toString());
+        }
+        
+        const response = await fetch(`${API_BASE}/api/incidents?${params.toString()}&limit=10000`);
+        const incidents = await response.json();
+        
+        const monthlyData: Record<string, any> = {};
+        
+        incidents.forEach((incident: any) => {
+          const date = new Date(incident.disclosure_date);
+          const monthKey = `${date.getFullYear()}-${String(date.getMonth() + 1).padStart(2, '0')}`;
+          const monthLabel = date.toLocaleDateString('en-US', { month: 'short', year: '2-digit' });
+          
+          if (!monthlyData[monthKey]) {
+            monthlyData[monthKey] = {
+              month: monthLabel,
+              Critical: 0,
+              High: 0,
+              Medium: 0,
+              Low: 0,
+              total: 0
+            };
+          }
+          
+          monthlyData[monthKey][incident.severity]++;
+          monthlyData[monthKey].total++;
+        });
+        
+        const sortedData = Object.entries(monthlyData)
+          .sort((a, b) => a[0].localeCompare(b[0]))
+          .map(([_, values]) => values)
+          .slice(-12);
+        
+        setChartData(sortedData);
+      } catch (error) {
+        console.error('Error fetching trend data:', error);
+        setChartData([
+          { month: 'Jan 24', Critical: 1, High: 2, Medium: 1, Low: 0, total: 4 },
+          { month: 'Feb 24', Critical: 0, High: 1, Medium: 2, Low: 0, total: 3 },
+          { month: 'Mar 24', Critical: 1, High: 2, Medium: 1, Low: 1, total: 5 },
+          { month: 'Apr 24', Critical: 1, High: 1, Medium: 2, Low: 0, total: 4 },
+          { month: 'May 24', Critical: 2, High: 2, Medium: 1, Low: 1, total: 6 },
+          { month: 'Jun 24', Critical: 1, High: 2, Medium: 1, Low: 1, total: 5 },
+          { month: 'Jul 24', Critical: 2, High: 3, Medium: 1, Low: 1, total: 7 },
+          { month: 'Aug 24', Critical: 1, High: 2, Medium: 2, Low: 1, total: 6 },
+          { month: 'Sep 24', Critical: 1, High: 2, Medium: 1, Low: 1, total: 5 },
+          { month: 'Oct 24', Critical: 2, High: 3, Medium: 1, Low: 1, total: 7 },
+          { month: 'Nov 24', Critical: 1, High: 2, Medium: 2, Low: 1, total: 6 },
+          { month: 'Dec 24', Critical: 2, High: 3, Medium: 1, Low: 1, total: 7 },
+        ]);
+      } finally {
+        setIsLoading(false);
+      }
+    };
+    
+    fetchTrendData();
+  }, [filters]);
+
+  const getActiveLines = () => {
+    if (filters?.severity && filters.severity !== 'ALL') {
+      return [filters.severity];
+    }
+    return ['Critical', 'High', 'Medium', 'Low'];
+  };
+  
+  const activeLines = getActiveLines();
+  
+  const last3Months = chartData.slice(-3);
+  const avgRate = last3Months.length > 0 
+    ? (last3Months.reduce((sum, item) => sum + item.total, 0) / 3).toFixed(1)
+    : '0';
+  
+  const totals = chartData.reduce((acc, item) => ({
+    Critical: acc.Critical + (item.Critical || 0),
+    High: acc.High + (item.High || 0),
+    Medium: acc.Medium + (item.Medium || 0),
+    Low: acc.Low + (item.Low || 0)
+  }), { Critical: 0, High: 0, Medium: 0, Low: 0 });
+  
+  if (isLoading) {
+    return (
+      <div className="glass-panel rounded-lg p-4">
+        <div className="flex items-center justify-center h-64">
+          <div className="text-cyber-tx3 animate-pulse">Loading chart data...</div>
+        </div>
+      </div>
+    );
+  }
+  
+  return (
+    <div className="glass-panel rounded-lg p-4">
+      {/* Header */}
+      <div className="flex items-center justify-between mb-4 flex-wrap gap-2">
+        <div className="flex items-center gap-2">
+          <TrendingUp className="w-4 h-4 text-cyber-cyan" />
+          <h3 className="text-sm font-semibold text-cyber-cyan">Severity Trend Analysis</h3>
+          {filters?.sector && filters.sector !== 'ALL' && (
+            <span className="text-[9px] bg-cyber-cyan/20 px-2 py-0.5 rounded">
+              Sector: {filters.sector}
+            </span>
+          )}
+          {filters?.severity && filters.severity !== 'ALL' && (
+            <span className="text-[9px] bg-cyber-cyan/20 px-2 py-0.5 rounded">
+              Severity: {filters.severity} Only
+            </span>
+          )}
+        </div>
+        <div className="flex gap-3">
+          <div className="flex items-center gap-1">
+            <div className="w-2.5 h-2.5 rounded-full" style={{ backgroundColor: severityColors.Critical }} />
+            <span className="text-xs text-cyber-tx2">Critical: <span className="text-white">{totals.Critical}</span></span>
+          </div>
+          <div className="flex items-center gap-1">
+            <div className="w-2.5 h-2.5 rounded-full" style={{ backgroundColor: severityColors.High }} />
+            <span className="text-xs text-cyber-tx2">High: <span className="text-white">{totals.High}</span></span>
+          </div>
+          <div className="flex items-center gap-1">
+            <div className="w-2.5 h-2.5 rounded-full" style={{ backgroundColor: severityColors.Medium }} />
+            <span className="text-xs text-cyber-tx2">Medium: <span className="text-white">{totals.Medium}</span></span>
+          </div>
+          <div className="flex items-center gap-1">
+            <div className="w-2.5 h-2.5 rounded-full" style={{ backgroundColor: severityColors.Low }} />
+            <span className="text-xs text-cyber-tx2">Low: <span className="text-white">{totals.Low}</span></span>
+          </div>
+        </div>
+      </div>
+      
+      {/* Line Chart */}
+      <ResponsiveContainer width="100%" height={300}>
+        <LineChart data={chartData} margin={{ top: 5, right: 30, left: 0, bottom: 5 }}>
+          <CartesianGrid strokeDasharray="3 3" stroke="#1E2130" />
+          <XAxis dataKey="month" stroke="#8A87A8" fontSize={10} />
+          <YAxis stroke="#8A87A8" fontSize={10} />
+          <Tooltip 
+            contentStyle={{ 
+              backgroundColor: '#12141C', 
+              border: '1px solid #1E2130',
+              borderRadius: '8px',
+              fontSize: '11px'
+            }}
+            labelStyle={{ color: '#7C8CBA' }}
+          />
+          <Legend 
+            wrapperStyle={{ fontSize: '11px' }}
+          />
+          {activeLines.includes('Critical') && (
+            <Line 
+              type="monotone" 
+              dataKey="Critical" 
+              stroke={severityColors.Critical}
+              strokeWidth={2}
+              dot={{ fill: severityColors.Critical, r: 4 }}
+              activeDot={{ r: 6 }}
+            />
+          )}
+          {activeLines.includes('High') && (
+            <Line 
+              type="monotone" 
+              dataKey="High" 
+              stroke={severityColors.High}
+              strokeWidth={2}
+              dot={{ fill: severityColors.High, r: 4 }}
+              activeDot={{ r: 6 }}
+            />
+          )}
+          {activeLines.includes('Medium') && (
+            <Line 
+              type="monotone" 
+              dataKey="Medium" 
+              stroke={severityColors.Medium}
+              strokeWidth={2}
+              dot={{ fill: severityColors.Medium, r: 4 }}
+              activeDot={{ r: 6 }}
+            />
+          )}
+          {activeLines.includes('Low') && (
+            <Line 
+              type="monotone" 
+              dataKey="Low" 
+              stroke={severityColors.Low}
+              strokeWidth={2}
+              dot={{ fill: severityColors.Low, r: 4 }}
+              activeDot={{ r: 6 }}
+            />
+          )}
+        </LineChart>
+      </ResponsiveContainer>
+      
+      {/* Footer Stats */}
+      <div className="pt-4 mt-2 border-t border-cyber-border">
+        <div className="grid grid-cols-3 gap-3 text-center">
+          <div>
+            <p className="text-[9px] text-cyber-tx3 uppercase tracking-wider font-mono">Incident Rate</p>
+            <p className="text-xl font-bold text-cyber-cyan">{avgRate}<span className="text-sm">/mo</span></p>
+          </div>
+          <div>
+            <p className="text-[9px] text-cyber-tx3 uppercase tracking-wider font-mono">Critical Trend</p>
+            <p className="text-xl font-bold text-cyber-red">{totals.Critical}</p>
+          </div>
+          <div>
+            <p className="text-[9px] text-cyber-tx3 uppercase tracking-wider font-mono">High Severity</p>
+            <p className="text-xl font-bold text-cyber-orange">{totals.High}</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  );
+}
+</file>
+
+<file path="frontend/app/components/Sidebar.tsx">
+// frontend/app/components/Sidebar.tsx
+'use client';
+
+import { 
+  Shield, 
+  AlertCircle, 
+  Building2, 
+  FileText, 
+  Users,
+  Clock,
+  Download,
+  AlertTriangle,
+  X
+} from 'lucide-react';
+
+interface SidebarProps {
+  metrics: any;
+  selectedIncident: any;
+  onExport: () => void;
+  onClose: () => void;
+}
+
+export function Sidebar({ metrics, selectedIncident, onExport, onClose }: SidebarProps) {
+  const API_BASE = process.env.NEXT_PUBLIC_API_URL || 'http://localhost:8000';
+  
+  const downloadSample = async () => {
+    const response = await fetch(`${API_BASE}/api/export/sample`);
+    const data = await response.json();
+    const blob = new Blob([JSON.stringify(data, null, 2)], { type: 'application/json' });
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement('a');
+    a.href = url;
+    a.download = 'sample_incidents.json';
+    a.click();
+    URL.revokeObjectURL(url);
+  };
+  
+  return (
+    <aside className="w-full h-full glass-panel border-l border-cyber-border flex flex-col overflow-y-auto relative">
+      {/* Close button */}
+      <button
+        onClick={onClose}
+        className="absolute top-4 right-4 p-1.5 hover:bg-cyber-border rounded-lg transition z-10"
+      >
+        <X className="w-4 h-4 text-cyber-tx2" />
+      </button>
+
+      <div className="p-5 space-y-6">
+        {/* Section A - Core Metrics */}
+        <div>
+          <div className="flex items-center gap-2 mb-4">
+            <Shield className="w-4 h-4 text-cyber-cyan" />
+            <p className="text-[10px] tracking-wider text-cyber-tx3 font-mono">
+              SECTION A — INTELLIGENCE METRICS
+            </p>
+          </div>
+          
+          <h1 className="text-xl font-semibold text-white mb-1">
+            Financial Cyber Risk
+          </h1>
+          <p className="text-sm text-cyber-tx2 mb-5">
+            Public disclosure & incident tracking
+          </p>
+          
+          <div className="grid grid-cols-2 gap-3">
+            <StatCard
+              icon={<AlertTriangle className="w-3.5 h-3.5" />}
+              label="Total Incidents"
+              value={metrics?.total_incidents?.toLocaleString() || '0'}
+              color="cyan"
+            />
+            <StatCard
+              icon={<AlertCircle className="w-3.5 h-3.5" />}
+              label="Critical Incidents"
+              value={metrics?.critical_incidents || '0'}
+              color="red"
+            />
+            <StatCard
+              icon={<Building2 className="w-3.5 h-3.5" />}
+              label="Companies Affected"
+              value={metrics?.unique_companies || '0'}
+              color="indigo"
+            />
+            <StatCard
+              icon={<Users className="w-3.5 h-3.5" />}
+              label="Records Exposed"
+              value={metrics ? `${(metrics.total_affected_records / 1000000).toFixed(1)}M` : '0'}
+              color="yellow"
+            />
+          </div>
+        </div>
+        
+        {/* Section B - Why This Matters */}
+        <div className="border-t border-cyber-border pt-5">
+          <div className="flex items-center gap-2 mb-3">
+            <AlertCircle className="w-3.5 h-3.5 text-cyber-yellow" />
+            <p className="text-[10px] tracking-wider text-cyber-tx3 font-mono">
+              SECTION B — WHY THIS MATTERS
+            </p>
+          </div>
+          
+          <p className="text-sm text-cyber-tx2 leading-relaxed">
+            Cyber incidents are now material events requiring public disclosure under SEC rules. 
+            Tracking these disclosures provides critical intelligence on sector risk patterns, 
+            response effectiveness, and governance quality. Investors and allocators use this 
+            data to assess cybersecurity posture and regulatory compliance.
+          </p>
+          
+          <div className="mt-3 p-3 bg-cyber-red/5 border border-cyber-red/20 rounded">
+            <p className="text-xs text-cyber-tx3">
+              <span className="text-cyber-red font-mono">⚠ KEY INSIGHT</span><br/>
+              Average response time: <span className="text-cyber-cyan">{metrics?.avg_response_time || 0} days</span><br/>
+              Estimated regulatory fines: <span className="text-cyber-yellow">${((metrics?.regulatory_fines || 0) / 1000000).toFixed(0)}M</span>
+            </p>
+          </div>
+        </div>
+        
+        {/* Section C - Who Controls the Rail */}
+        <div className="border-t border-cyber-border pt-5">
+          <div className="flex items-center gap-2 mb-3">
+            <FileText className="w-3.5 h-3.5 text-cyber-cyan" />
+            <p className="text-[10px] tracking-wider text-cyber-tx3 font-mono">
+              SECTION C — WHO CONTROLS THE RAIL
+            </p>
+          </div>
+          
+          <div className="space-y-2">
+            <div className="flex justify-between items-center text-sm">
+              <span className="text-cyber-tx2">SEC EDGAR Database</span>
+              <span className="font-mono text-cyber-cyan">Filing Source</span>
+            </div>
+            <div className="flex justify-between items-center text-sm">
+              <span className="text-cyber-tx2">GDELT News Feed</span>
+              <span className="font-mono text-cyber-cyan">Media Monitor</span>
+            </div>
+            <div className="flex justify-between items-center text-sm">
+              <span className="text-cyber-tx2">CISA Alerts</span>
+              <span className="font-mono text-cyber-cyan">Govt Intel</span>
+            </div>
+          </div>
+          
+          <div className="mt-3 pt-2 text-[10px] text-cyber-tx3">
+            Data sources: SEC EDGAR, GDELT (synthetic for demo)
+          </div>
+        </div>
+        
+        {/* Section D - Response Metrics */}
+        <div className="border-t border-cyber-border pt-5">
+          <div className="flex items-center gap-2 mb-3">
+            <Clock className="w-3.5 h-3.5 text-cyber-cyan" />
+            <p className="text-[10px] tracking-wider text-cyber-tx3 font-mono">
+              SECTION D — RESPONSE METRICS
+            </p>
+          </div>
+          
+          <div className="space-y-2">
+            <div className="flex justify-between">
+              <span className="text-xs text-cyber-tx2">Avg Response Time</span>
+              <span className="text-xs font-mono text-cyber-cyan">{metrics?.avg_response_time || 0} days</span>
+            </div>
+            <div className="flex justify-between">
+              <span className="text-xs text-cyber-tx2">Cyber Insurance Claims</span>
+              <span className="text-xs font-mono text-cyber-yellow">{metrics?.cyber_insurance_claims?.toLocaleString() || 0}</span>
+            </div>
+            <div className="flex justify-between">
+              <span className="text-xs text-cyber-tx2">Regulatory Fines</span>
+              <span className="text-xs font-mono text-cyber-red">${((metrics?.regulatory_fines || 0) / 1000000).toFixed(1)}M</span>
+            </div>
+          </div>
+        </div>
+        
+        {/* Section E - Data Controls */}
+        <div className="border-t border-cyber-border pt-5">
+          <p className="text-[10px] tracking-wider text-cyber-tx3 font-mono mb-3">
+            SECTION E — DATA CONTROLS
+          </p>
+          
+          <div className="flex gap-3">
+            <button
+              onClick={onExport}
+              className="flex-1 flex items-center justify-center gap-1.5 font-mono text-[11px] border border-cyber-border text-cyber-tx2 px-3 py-2 rounded hover:border-cyber-cyan hover:text-cyber-cyan transition"
+            >
+              <Download className="w-3 h-3" />
+              EXPORT
+            </button>
+            
+            <button
+              onClick={downloadSample}
+              className="flex-1 font-mono text-[11px] border border-cyber-border text-cyber-tx2 px-3 py-2 rounded hover:border-cyber-cyan hover:text-cyber-cyan transition"
+            >
+              SAMPLE
+            </button>
+          </div>
+        </div>
+      </div>
+    </aside>
+  );
+}
+
+function StatCard({ icon, label, value, color }: any) {
+  const colorClasses: Record<string, string> = {
+    cyan: 'text-cyber-cyan',
+    red: 'text-cyber-red',
+    indigo: 'text-cyber-indigo',
+    yellow: 'text-cyber-yellow',
+  };
+  
+  return (
+    <div className="glass-panel rounded p-3">
+      <div className="flex items-center gap-1.5 mb-1">
+        <div className={`${colorClasses[color]}`}>{icon}</div>
+        <p className="text-[9px] font-mono text-cyber-tx3 uppercase">{label}</p>
+      </div>
+      <p className={`text-lg font-semibold ${colorClasses[color]}`}>{value}</p>
+    </div>
+  );
+}
+</file>
+
+<file path="frontend/app/components/Topbar.tsx">
+// frontend/app/components/Topbar.tsx
+'use client';
+
+import { Shield, AlertTriangle, Download, TrendingUp, Info, X, PanelLeftClose, PanelLeftOpen } from 'lucide-react';
+import { useState } from 'react';
+
+interface TopbarProps {
+  totalIncidents: number;
+  criticalIncidents: number;
+  onToggleSidebar: () => void;
+  isSidebarOpen: boolean;
+}
+
+export function Topbar({ totalIncidents, criticalIncidents, onToggleSidebar, isSidebarOpen }: TopbarProps) {
+  const [showMetadata, setShowMetadata] = useState(false);
+  const API_BASE = process.env.NEXT_PUBLIC_API_URL || 'http://localhost:8000';
+  
+  return (
+    <>
+      <header className="h-14 glass-panel border-b border-cyber-border flex items-center px-5 gap-4 shrink-0 z-50">
+        <div className="flex items-center gap-3">
+          <div className="w-2 h-2 rounded-full bg-cyber-cyan animate-pulse" />
+          <span className="text-cyber-tx2 text-xs tracking-wider font-mono">
+            / FINANCIAL RAIL INTELLIGENCE
+          </span>
+        </div>
+        
+        <div className="w-px h-5 bg-cyber-border" />
+        
+        <Shield className="w-4 h-4 text-cyber-cyan" />
+        <span className="text-cyber-tx2 text-xs font-mono">
+          InfoCreon Internship - CYBER INCIDENT DISCLOSURE TRACKER
+        </span>
+        
+        <div className="ml-auto flex items-center gap-3">
+          {/* Toggle Sidebar Button - Always visible */}
+          <button
+            onClick={onToggleSidebar}
+            className="p-1.5 hover:bg-cyber-border rounded-lg transition flex items-center gap-1.5"
+            aria-label={isSidebarOpen ? 'Close sidebar' : 'Open sidebar'}
+          >
+            {isSidebarOpen ? (
+              <>
+                <PanelLeftClose className="w-4 h-4 text-cyber-cyan transition" />
+                <span className="text-[10px] font-mono text-cyber-cyan hidden lg:inline">CLOSE</span>
+              </>
+            ) : (
+              <>
+                <PanelLeftOpen className="w-4 h-4 text-cyber-tx3 hover:text-cyber-cyan transition" />
+                <span className="text-[10px] font-mono text-cyber-tx3 hidden lg:inline">INTELLIGENCE</span>
+              </>
+            )}
+          </button>
+
+          <div className="flex items-center gap-2">
+            <AlertTriangle className="w-3 h-3 text-cyber-red" />
+            <span className="font-mono text-[11px] text-cyber-red">
+              {criticalIncidents} CRITICAL
+            </span>
+          </div>
+          
+          <div className="flex items-center gap-2">
+            <TrendingUp className="w-3 h-3 text-cyber-cyan" />
+            <span className="font-mono text-[11px] text-cyber-cyan">
+              {totalIncidents.toLocaleString()} INCIDENTS
+            </span>
+          </div>
+          
+          <a
+            href={`${API_BASE}/api/export/csv`}
+            target="_blank"
+            className="flex items-center gap-1.5 font-mono text-[10px] border border-cyber-border text-cyber-tx2 px-2.5 py-1 rounded-sm hover:border-cyber-cyan hover:text-cyber-cyan transition"
+          >
+            <Download className="w-3 h-3" />
+            EXPORT CSV
+          </a>
+
+          <button
+            onClick={() => setShowMetadata(true)}
+            className="p-1.5 hover:bg-cyber-border rounded-lg transition group"
+            aria-label="Show metadata"
+          >
+            <Info className="w-4 h-4 text-cyber-tx3 group-hover:text-cyber-cyan transition" />
+          </button>
+        </div>
+      </header>
+
+      {/* Metadata Modal */}
+      {showMetadata && (
+        <div className="fixed inset-0 z-[1200] flex items-center justify-center bg-black/80 backdrop-blur-sm">
+          <div className="glass-panel rounded-xl p-8 max-w-md w-full animate-slide-in">
+            <div className="flex items-start justify-between mb-6">
+              <h3 className="text-lg font-semibold text-cyber-cyan">System Metadata</h3>
+              <button
+                onClick={() => setShowMetadata(false)}
+                className="p-1 hover:bg-cyber-border rounded-lg transition"
+              >
+                <X className="w-5 h-5 text-cyber-tx2" />
+              </button>
+            </div>
+            
+            <div className="space-y-4">
+              <div className="border-b border-cyber-border pb-3">
+                <p className="text-xs text-cyber-tx3 uppercase tracking-wider font-mono">Developer</p>
+                <p className="text-sm text-cyber-tx font-medium mt-1">Mariyam Rahim</p>
+              </div>
+              
+              <div className="border-b border-cyber-border pb-3">
+                <p className="text-xs text-cyber-tx3 uppercase tracking-wider font-mono">Batch</p>
+                <p className="text-sm text-cyber-tx font-medium mt-1">Batch 3</p>
+              </div>
+              
+              <div className="border-b border-cyber-border pb-3">
+                <p className="text-xs text-cyber-tx3 uppercase tracking-wider font-mono">Stack</p>
+                <p className="text-sm text-cyber-tx font-medium mt-1">
+                  Next.js 14 / FastAPI / TypeScript / Tailwind CSS / Recharts
+                </p>
+              </div>
+              
+              <div>
+                <p className="text-xs text-cyber-tx3 uppercase tracking-wider font-mono">Rail</p>
+                <p className="text-sm text-cyber-tx font-medium mt-1">Financial Intelligence</p>
+              </div>
+            </div>
+            
+            <button
+              onClick={() => setShowMetadata(false)}
+              className="w-full mt-6 py-2.5 bg-cyber-cyan/10 text-cyber-cyan border border-cyber-cyan/30 rounded-lg hover:bg-cyber-cyan/20 transition font-mono text-sm"
+            >
+              CLOSE
+            </button>
+          </div>
+        </div>
+      )}
+    </>
+  );
+}
+</file>
+
+<file path="frontend/app/globals.css">
+/* frontend/app/globals.css */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    box-sizing: border-box;
+  }
+  
+  body {
+    background-color: #0A0B0F;
+    color: #E8E6ED;
+    font-family: system-ui, -apple-system, sans-serif;
+    overflow: hidden;
+  }
+}
+
+@layer components {
+  .glass-panel {
+    backdrop-filter: blur(12px);
+    background-color: rgba(18, 20, 28, 0.85);
+    border: 1px solid #1E2130;
+  }
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0A0B0F;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #1E2130;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #7C8CBA;
+}
+
+/* Table styles */
+.incident-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.incident-table th {
+  text-align: left;
+  padding: 12px;
+  background-color: rgba(124, 140, 186, 0.1);
+  color: #7C8CBA;
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  border-bottom: 1px solid #1E2130;
+}
+
+.incident-table td {
+  padding: 12px;
+  border-bottom: 1px solid #1E2130;
+  font-size: 13px;
+}
+
+.incident-table tr:hover {
+  background-color: rgba(124, 140, 186, 0.05);
+}
+
+/* Severity badges - Financial Rail themed */
+.severity-critical {
+  background-color: rgba(212, 90, 106, 0.2);
+  color: #D45A6A;
+  border: 1px solid rgba(212, 90, 106, 0.3);
+}
+
+.severity-high {
+  background-color: rgba(196, 122, 90, 0.2);
+  color: #C47A5A;
+  border: 1px solid rgba(196, 122, 90, 0.3);
+}
+
+.severity-medium {
+  background-color: rgba(124, 140, 186, 0.2);
+  color: #7C8CBA;
+  border: 1px solid rgba(124, 140, 186, 0.3);
+}
+
+.severity-low {
+  background-color: rgba(107, 158, 122, 0.2);
+  color: #6B9E7A;
+  border: 1px solid rgba(107, 158, 122, 0.3);
+}
+</file>
+
+<file path="frontend/app/layout.tsx">
+import type { Metadata } from 'next';
+require('./globals.css');
+
+export const metadata: Metadata = {
+  title: 'Cyber Incident Tracker | Real Rails Intelligence',
+  description: 'Track publicly disclosed cyber incidents, SEC filings, and sector patterns',
+};
+
+export default function RootLayout({
+  children,
+}: {
+  children: React.ReactNode;
+}) {
+  return (
+    <html lang="en">
+      <body>{children}</body>
+    </html>
+  );
+}
+</file>
+
+<file path="frontend/app/page.tsx">
+// frontend/app/page.tsx
+'use client';
+
+import { useState, useEffect } from 'react';
+import { Topbar } from './components/Topbar';
+import { Sidebar } from './components/Sidebar';
+import { FilterPanel } from './components/FilterPanel';
+import { IncidentTable } from './components/IncidentTable';
+import { SeverityTrendChart } from './components/SeverityTrendChart';
+import { IncidentDetailModal } from './components/IncidentDetailModal';
+
+export interface Filters {
+  sector: string;
+  severity: string;
+  minScore: number;
+  company: string;
+  incidentType: string;
+}
+
+export default function Home() {
+  const API_BASE = process.env.NEXT_PUBLIC_API_URL || 'http://localhost:8000';
+  
+  const [metrics, setMetrics] = useState<any>(null);
+  const [incidents, setIncidents] = useState<any[]>([]);
+  const [filters, setFilters] = useState<Filters>({
+    sector: 'ALL',
+    severity: 'ALL',
+    minScore: 0,
+    company: '',
+    incidentType: 'ALL',
+  });
+  const [sectors, setSectors] = useState<any[]>([]);
+  const [companies, setCompanies] = useState<any[]>([]);
+  const [incidentTypes, setIncidentTypes] = useState<any[]>([]);
+  const [trendData, setTrendData] = useState<any[]>([]);
+  const [selectedIncident, setSelectedIncident] = useState<any>(null);
+  const [isSidebarOpen, setIsSidebarOpen] = useState(false); // Default: closed
+
+  // Fetch initial data
+  useEffect(() => {
+    fetch(`${API_BASE}/api/metrics`)
+      .then(res => res.json())
+      .then(setMetrics)
+      .catch(console.error);
+    
+    fetch(`${API_BASE}/api/sectors`)
+      .then(res => res.json())
+      .then(setSectors)
+      .catch(console.error);
+    
+    fetch(`${API_BASE}/api/companies`)
+      .then(res => res.json())
+      .then(setCompanies)
+      .catch(console.error);
+    
+    fetch(`${API_BASE}/api/incident-types`)
+      .then(res => res.json())
+      .then(setIncidentTypes)
+      .catch(console.error);
+    
+    fetch(`${API_BASE}/api/trend?period=month`)
+      .then(res => res.json())
+      .then(setTrendData)
+      .catch(console.error);
+  }, []);
+
+  // Fetch incidents when filters change
+  useEffect(() => {
+    const params = new URLSearchParams();
+    if (filters.sector !== 'ALL') params.append('sector', filters.sector);
+    if (filters.severity !== 'ALL') params.append('severity', filters.severity);
+    if (filters.minScore > 0) params.append('min_severity_score', filters.minScore.toString());
+    if (filters.company) params.append('company', filters.company);
+    if (filters.incidentType !== 'ALL') params.append('incident_type', filters.incidentType);
+    
+    fetch(`${API_BASE}/api/incidents?${params.toString()}`)
+      .then(res => res.json())
+      .then(setIncidents)
+      .catch(console.error);
+  }, [filters]);
+
+  const handleFilterChange = (newFilters: Filters) => {
+    setFilters(newFilters);
+  };
+
+  const toggleSidebar = () => {
+    setIsSidebarOpen(!isSidebarOpen);
+  };
+
+  return (
+    <div className="w-screen h-screen flex flex-col overflow-hidden">
+      <Topbar 
+        totalIncidents={metrics?.total_incidents || 0}
+        criticalIncidents={metrics?.critical_incidents || 0}
+        onToggleSidebar={toggleSidebar}
+        isSidebarOpen={isSidebarOpen}
+      />
+      
+      {/* Main Layout - 100% width, sidebar as overlay */}
+      <div className="flex-1 relative overflow-hidden">
+        {/* Main Content - Always 100% width */}
+        <div className="w-full h-full flex flex-col overflow-hidden p-5 gap-4">
+          {/* Filter Panel - stays at top */}
+          <FilterPanel
+            filters={filters}
+            onChange={handleFilterChange}
+            sectors={sectors}
+            companies={companies}
+            incidentTypes={incidentTypes}
+          />
+          
+          {/* Scrollable Content Area */}
+          <div className="flex-1 overflow-y-auto space-y-4">
+            {/* Severity Trend Chart */}
+            <SeverityTrendChart 
+              data={trendData}
+              metrics={metrics}
+              filters={filters}
+            />
+            
+            {/* Incident Table */}
+            <div className="glass-panel rounded-lg overflow-hidden">
+              <div className="p-4 border-b border-cyber-border sticky top-0 bg-cyber-surface/95 backdrop-blur-sm z-10">
+                <h2 className="text-sm font-semibold text-cyber-cyan">Incident Disclosure Registry</h2>
+                <p className="text-xs text-cyber-tx2 mt-1">Publicly disclosed cyber incidents and SEC filings</p>
+              </div>
+              <div className="overflow-x-auto">
+                <IncidentTable 
+                  incidents={incidents} 
+                  onSelectIncident={setSelectedIncident}
+                />
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        {/* Sidebar - Overlay on right side */}
+        <div className={`
+          fixed top-0 right-0 h-full w-[420px] z-[1000]
+          transition-all duration-300 ease-in-out
+          ${isSidebarOpen ? 'translate-x-0' : 'translate-x-full'}
+        `}>
+          {/* Backdrop */}
+          {isSidebarOpen && (
+            <div 
+              className="fixed inset-0 bg-black/50 backdrop-blur-sm -z-10"
+              onClick={toggleSidebar}
+            />
+          )}
+          <Sidebar 
+            metrics={metrics}
+            selectedIncident={selectedIncident}
+            onExport={() => window.open(`${API_BASE}/api/export/csv`)}
+            onClose={() => setIsSidebarOpen(false)}
+          />
+        </div>
+      </div>
+      
+      {/* Incident Detail Modal */}
+      {selectedIncident && (
+        <IncidentDetailModal 
+          incident={selectedIncident}
+          onClose={() => setSelectedIncident(null)}
+        />
+      )}
+    </div>
+  );
+}
+</file>
+
+<file path="frontend/.dockerignore">
+node_modules
+npm-debug.log
+yarn-debug.log
+yarn-error.log
+.next
+out
+.git
+.gitignore
+README.md
+.vscode
+.idea
+*.log
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+</file>
+
+<file path="frontend/.env.example">
+# Backend API URL
+NEXT_PUBLIC_API_URL=https://cyber-incidents-backend.victoriousmoss-96518168.uaenorth.azurecontainerapps.io
+
+# SEC EDGAR API (optional - for real data)
+# SEC_EDGAR_API_KEY=your_sec_edgar_api_key_here
+
+# GDELT API (optional - for real data)
+# GDELT_API_KEY=your_gdelt_api_key_here
+
+# Note: This project currently uses synthetic data.
+# To use real data, uncomment and add your API keys.
+</file>
+
+<file path="frontend/Dockerfile">
+# Multi-stage build for Next.js
+FROM node:20-alpine AS builder
+
+WORKDIR /app
+
+# Copy package files and install dependencies
+COPY package.json package-lock.json* ./
+RUN npm ci --legacy-peer-deps
+
+# Copy source code and build
+COPY . .
+RUN npm run build
+
+# Production stage
+FROM node:20-alpine AS runner
+
+WORKDIR /app
+
+ENV NODE_ENV=production
+
+# Copy build output
+COPY --from=builder /app/.next ./.next
+COPY --from=builder /app/package.json ./package.json
+COPY --from=builder /app/node_modules ./node_modules
+
+# Create public directory (Next.js needs this even if empty)
+RUN mkdir -p /app/public
+
+EXPOSE 3000
+
+CMD ["npm", "start"]
+</file>
+
+<file path="frontend/Dockerfile.dev">
+FROM node:20-alpine
+
+WORKDIR /app
+
+COPY package.json package-lock.json* ./
+RUN npm ci --legacy-peer-deps
+
+COPY . .
+
+EXPOSE 3000
+
+CMD ["npm", "run", "dev"]
+</file>
+
+<file path="frontend/package.json">
+{
+  "name": "cyber-incident-tracker",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start"
+  },
+  "dependencies": {
+    "@tanstack/react-table": "^8.21.3",
+    "clsx": "^2.1.1",
+    "lucide-react": "^0.378.0",
+    "next": "14.2.0",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "recharts": "^2.15.4"
+  },
+  "devDependencies": {
+    "@types/node": "^20",
+    "@types/react": "^18",
+    "@types/react-dom": "^18",
+    "autoprefixer": "^10.5.0",
+    "eslint": "^8",
+    "eslint-config-next": "14.2.0",
+    "postcss": "^8.5.15",
+    "tailwindcss": "^3.4.19",
+    "typescript": "^5"
+  }
+}
+</file>
+
+<file path="frontend/postcss.config.js">
+module.exports = {
+  plugins: {
+    tailwindcss: {},
+    autoprefixer: {},
+  },
+}
+</file>
+
+<file path="frontend/tailwind.config.js">
+// frontend/tailwind.config.js
+/** @type {import('tailwindcss').Config} */
+module.exports = {
+  content: [
+    './app/**/*.{js,ts,jsx,tsx,mdx}',
+    './components/**/*.{js,ts,jsx,tsx,mdx}',
+  ],
+  theme: {
+    extend: {
+      colors: {
+        cyber: {
+          // Financial Rail: Cold obsidian with slate-purple undertone
+          bg: '#0A0B0F', // Deep obsidian base
+          surface: '#12141C', // Slate-purple surface
+          border: '#1E2130', // Dark slate-purple border
+          cyan: '#7C8CBA', // Muted slate-purple accent (replacing cyan)
+          indigo: '#6B5B8E',
+          red: '#D45A6A',
+          yellow: '#C4A35A',
+          green: '#6B9E7A',
+          orange: '#C47A5A',
+          tx: '#E8E6ED',
+          tx2: '#8A87A8',
+          tx3: '#4A4868',
+        },
+      },
+      fontFamily: {
+        mono: ['JetBrains Mono', 'monospace'],
+        sans: ['Inter', 'system-ui', 'sans-serif'],
+      },
+      animation: {
+        'slide-in': 'slideIn 0.3s cubic-bezier(0.16, 1, 0.3, 1)',
+        'slide-out': 'slideOut 0.3s cubic-bezier(0.16, 1, 0.3, 1)',
+      },
+      keyframes: {
+        slideIn: {
+          from: {
+            transform: 'translateX(100%)',
+            opacity: '0',
+          },
+          to: {
+            transform: 'translateX(0)',
+            opacity: '1',
+          },
+        },
+        slideOut: {
+          from: {
+            transform: 'translateX(0)',
+            opacity: '1',
+          },
+          to: {
+            transform: 'translateX(100%)',
+            opacity: '0',
+          },
+        },
+      },
+    },
+  },
+  plugins: [],
+}
+</file>
+
+<file path="frontend/tsconfig.json">
+{
+  "compilerOptions": {
+    "target": "ES2017",
+    "lib": [
+      "dom",
+      "dom.iterable",
+      "esnext"
+    ],
+    "allowJs": true,
+    "skipLibCheck": true,
+    "strict": true,
+    "noEmit": true,
+    "esModuleInterop": true,
+    "module": "esnext",
+    "moduleResolution": "bundler",
+    "resolveJsonModule": true,
+    "isolatedModules": true,
+    "jsx": "preserve",
+    "incremental": true,
+    "plugins": [
+      {
+        "name": "next"
+      }
+    ],
+    "paths": {
+      "@/*": [
+        "./*"
+      ]
+    }
+  },
+  "include": [
+    "next-env.d.ts",
+    "**/*.ts",
+    "**/*.tsx",
+    ".next/types/**/*.ts"
+  ],
+  "exclude": [
+    "node_modules"
+  ]
+}
+</file>
+
+<file path=".gitignore">
+# Dependencies
+node_modules/
+.pnp/
+.pnp.js
+
+# Testing
+coverage/
+
+# Next.js
+.next/
+out/
+
+# Production
+build/
+
+# Misc
+.DS_Store
+*.pem
+
+# Debug
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Local env files
+.env*.local
+.env
+
+# Vercel
+.vercel
+
+# TypeScript
+*.tsbuildinfo
+next-env.d.ts
+
+# Python
+__pycache__/
+venv/
+*.pyc
+.pytest_cache/
+
+# Backend data
+backend/data/*.csv
+backend/data/*.parquet
+backend/data/*.json
+!backend/data/metrics.json
+
+# Docker
+*.pid
+docker-compose.override.yml
+.idea/
+.vscode/
+
+# Backend data
+backend/data/*.csv
+backend/data/*.parquet
+!backend/data/metrics.json
+
+# Frontend
+frontend/.next/
+frontend/node_modules/
+frontend/out/
+
+# Environment files (keep examples)
+*.env
+!*.env.example
+*.env.local
+!*.env.local.example
+</file>
+
+<file path="docker-compose.yml">
+services:
+  backend:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    container_name: cyber-tracker-backend
+    ports:
+      - "8000:8000"
+    volumes:
+      # Mount data directory to persist generated data
+      - ./backend/data:/app/data
+    environment:
+      - PYTHONUNBUFFERED=1
+    env_file:
+      - ./backend/.env
+    networks:
+      - cyber-network
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "curl", "-f", "https://cyber-incidents-backend.victoriousmoss-96518168.uaenorth.azurecontainerapps.io/api/metrics"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 10s
+
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+
+    container_name: cyber-tracker-frontend
+    ports:
+      - "3000:3000"
+    environment:
+      - NODE_ENV=production
+      - NEXT_PUBLIC_API_URL=http://backend:8000
+    env_file:
+      - ./frontend/.env.local
+    depends_on:
+      backend:
+        condition: service_healthy
+    networks:
+      - cyber-network
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "wget", "--no-verbose", "--tries=1", "--spider", "http://localhost:3000"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 15s
+
+networks:
+  cyber-network:
+    driver: bridge
+    name: cyber-tracker-network
+</file>
+
+<file path="README.md">
+# Cyber Incident Disclosure Tracker
+
+A production-grade intelligence dashboard for tracking publicly disclosed cyber incidents, SEC filings, and sector-specific risk patterns.
+
+## Quick Start
+
+### Backend
+```bash
+cd backend
+pip install -r requirements.txt
+python data_generator.py
+uvicorn main:app --reload --port 8000
+```
+### Frontend
+```bash
+cd frontend
+npm install
+npm run dev
+```
+
+Open http://localhost:3000
+
+## Features
+
+- Incident Registry - Searchable/filterable table of all incidents
+- SEC EDGAR Links - Direct links to official filings
+- Severity Trend Chart - Line chart showing incident patterns
+- Sector Filters - Technology, Finance, Healthcare, Energy, Retail, Telecom
+- Severity Scoring - 0-100 severity scoring system
+- Response Checklist - Track incident remediation steps
+- CSV Export - Download data for offline analysis
+
+## Tech Stack
+
+**Frontend:** Next.js 14, TypeScript, Tailwind CSS, Recharts, Lucide React
+
+**Backend:** FastAPI, Pandas, Python, Uvicorn
+
+## License
+
+MIT
+
+## Environment Variables
+
+Create `.env.local` in the `frontend` directory:
+NEXT_PUBLIC_API_URL=http://localhost:8000
+
+## API Endpoints
+
+| Endpoint | Description |
+|----------|-------------|
+| /api/incidents | Get filtered incidents |
+| /api/metrics | Get aggregated metrics |
+| /api/sectors | Get all sectors |
+| /api/trend | Get severity trend data |
+| /api/export/csv | Download CSV data |
+
+## Dashboard Sections
+
+**70% Area (Main Content)**
+- Filter Panel - Sector, severity, and score filters
+- Severity Trend Chart - Line chart with severity breakdown
+- Incident Registry - Table with SEC filing links
+
+**30% Area (Sidebar)**
+- Section A - Intelligence metrics
+- Section B - Why This Matters
+- Section C - Who Controls the Rail
+- Section D - Response metrics
+- Section E - Export controls
+
+## Color Scheme
+
+| Severity | Color |
+|----------|-------|
+| Critical | Red |
+| High | Purple |
+| Medium | Cyan |
+| Low | Green |
+
+## Filter Parameters
+
+| Parameter | Type | Description |
+|-----------|------|-------------|
+| sector | string | Filter by sector (Technology, Finance, etc.) |
+| severity | string | Filter by severity (Critical, High, Medium, Low) |
+| min_severity_score | int | Minimum severity score (0-100) |
+| company | string | Filter by company name |
+| incident_type | string | Filter by incident type |
+
+## Data Sources
+
+### Current Data (Synthetic)
+The dashboard currently uses **synthetic data** for demonstration purposes. This allows you to:
+- Test the dashboard immediately without API keys
+- See realistic incident patterns
+- Understand the full feature set
+
+### Real Data Sources (Optional)
+
+#### SEC EDGAR
+The SEC EDGAR database provides real corporate filings including 8-K, 10-K, and 10-Q reports that disclose cyber incidents.
+
+**To enable SEC EDGAR:**
+1. Get an API key from https://www.sec.gov/edgar/searchedgar/access
+2. Add to `.env.local`:
+   SEC_EDGAR_API_KEY=your_api_key_here
+
+#### GDELT
+The GDELT Project monitors global news media for cyber incident mentions.
+
+**To enable GDELT:**
+1. Access GDELT API at https://www.gdeltproject.org/data.html
+2. Add to `.env.local`:GDELT_API_KEY=your_api_key_here
+
+
+### Switching to Real Data
+
+1. Uncomment the API key lines in `.env.example`
+2. Rename `.env.example` to `.env.local`
+3. Add your actual API keys
+4. Modify `backend/data_generator.py` to fetch from APIs instead of generating synthetic data
+
+## Troubleshooting
+
+### CORS Errors
+- Ensure backend is running on port 8000
+- Check that frontend is running on port 3000
+- Verify CORS middleware in `backend/main.py`
+
+### Data Not Loading
+- Run `python data_generator.py` to regenerate data
+- Check that `backend/data/incidents.csv` exists
+- Verify file paths in `backend/main.py`
+
+### Chart Not Displaying
+- Install recharts: `npm install recharts`
+- Check browser console for errors
+- Verify trend data is being fetched from API
+
+### Filters Not Working
+- Open browser console (F12) to check for errors
+- Verify API endpoints are responding
+- Check that filter parameters are being sent correctly
+
+### Module Not Found Errors
+- Backend: `pip install -r requirements.txt`
+- Frontend: `npm install`
+
+### Port Already in Use
+- Change backend port: `uvicorn main:app --reload --port 8001`
+- Update `.env.local` with new port
+
+## Project Structure
+```
+cyber-incident-tracker/
+├── backend/
+│ ├── main.py
+│ ├── data_generator.py
+│ ├── requirements.txt
+│ └── data/
+│ ├── incidents.csv
+│ └── metrics.json
+├── frontend/
+│ ├── app/
+│ │ ├── layout.tsx
+│ │ ├── page.tsx
+│ │ ├── globals.css
+│ │ └── components/
+│ │ ├── Topbar.tsx
+│ │ ├── Sidebar.tsx
+│ │ ├── FilterPanel.tsx
+│ │ ├── IncidentTable.tsx
+│ │ ├── SeverityTrendChart.tsx
+│ │ └── IncidentDetailModal.tsx
+│ ├── package.json
+│ ├── tsconfig.json
+│ └── tailwind.config.js
+├── .gitignore
+└── README.md
+```
+</file>
+
+</files>
